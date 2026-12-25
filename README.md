@@ -44,7 +44,7 @@ your-workspace/
 - `segments/` — 各カントを場面の切れ目で分割した境界データ（`fix_brackets.py` で使用。`inferno.jsonl`、`purgatorio.jsonl`、`paradiso.jsonl`）
 - `fable/`、`astra/`、`gemma4-26b/` — モデル別のサンプル出力（サイトは `astra/` を使用）
 
-解説記事と翻訳テキスト・原文コーパスのアライメント点検・修正手順は [ALIGNMENT.md](ALIGNMENT.md) を参照してください。また、`astra/` については公刊注釈書との照合による解説の点検・補正も実施済みです（[astra/README.md](astra/README.md) 参照）。
+解説記事と翻訳テキスト・原文コーパスのアライメント点検・修正手順は [ALIGNMENT.md](ALIGNMENT.md) を参照してください。また、`astra/` については公刊注釈書との照合による解説の点検・補正も実施済みであり（[astra/README.md](astra/README.md) 参照）、現在は `dante-la-el` との4言語版解説統合を進めています（[PLAN.md](PLAN.md) 参照）。
 
 ## スクリプト一覧
 
