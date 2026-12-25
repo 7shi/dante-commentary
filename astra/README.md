@@ -61,3 +61,10 @@ uv run scripts/generate.py inferno -c 1 -m openai:gpt-6-astra -d astra
 気になる点は**鍵括弧の不整合**のみである。93行で開いた台詞が96行末で閉じられているが、ウェルギリウスの発言は111行まで続く。また、67〜78行の一続きの発言も75行末で閉じられ76行で開き直されている。1行単位で翻訳する以上、台詞の範囲は行を跨いだ情報となるため、原文の `«»` を手掛かりに後処理スクリプト（[`scripts/fix_brackets.py`](../scripts/fix_brackets.py)）で補正する（詳細は [PLAN.md](../PLAN.md#鍵括弧の整合) を参照）。
 
 解釈が分かれうる訳語は、いずれも `01.md` 側の注釈と対応している。17行 `raggi del pianeta` の「天体の光」には「『天体』は太陽を指します。中世の天動説的な宇宙観では、太陽も地球の周囲を巡る天体の一つに数えられていました」という説明があり、118行 `color che son contenti nel foco` の「苦しみを受け入れている者たち」には「煉獄の魂は、苦痛そのものを快楽としているのではありません。浄化の先に救いがあるため、その苦痛を受け入れています」という説明がある。翻訳で語を選び、解説で根拠を示すという役割分担が一貫している。gemma4-26b が17行を「惑星の光」と訳して注釈も付けなかったのとは事情が異なる。
+
+## 生成後の補正
+
+上記の講評は地獄篇第1歌の生成直後の出力に対するものである。その後、全100歌に対して以下の補正を実施している。
+
+1. **アライメントと形式の統一**: [`scripts/fix_brackets.py`](../scripts/fix_brackets.py)・[`scripts/fix_quote_blocks.py`](../scripts/fix_quote_blocks.py) および [ALIGNMENT.md](../ALIGNMENT.md) の手順により、引用ブロックの補完・順序整列、見出しへの行範囲（`## N. タイトル（X～Y行）`）の付与、「です・ます調」への文体統一を行った。
+2. **公刊注釈書との照合による解説の補正**: 姉妹リポジトリ [dante-la-el](https://github.com/7shi/dante-la-el) に収録された英語の公刊注釈書（Inferno: Carlyle および Temple Classics の Oelsner、Purgatorio: Okey / Oelsner、Paradiso: Wicksteed / Oelsner）および底本（`dante-corpus`）と全100歌を LLM で照合し、点検結果と修正状況を [inferno/MEMO.md](inferno/MEMO.md)・[purgatorio/MEMO.md](purgatorio/MEMO.md)・[paradiso/MEMO.md](paradiso/MEMO.md) に記録したうえで、解説記事（`<NN>.md`）の事実誤認の訂正、言及漏れの詩行・典拠の補記、見出し行範囲・引用位置の調整、固有名詞表記の整理を適用した。なお、逐行訳（`<NN>.txt`）は `dante-la-el` 側の他言語（英語・現代ギリシア語・エスペラント）の解説との統合後に修正する方針のため、現時点では未変更である。

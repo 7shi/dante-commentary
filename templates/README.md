@@ -7,7 +7,7 @@ file|description
 ----|----
 [canto.html](canto.html) | per-canto page: the canto's full Italian/Japanese text, side by side line by line, grouped under the commentary's section headings — each section holds one or more units: an annotated unit merges a quoted line range with the commentary prose that follows it into one block, a plain unit (no quote in that section covers those lines) shows the lines alone, dimmed
 [part_index.html](part_index.html) | per-canticle index page (`{canticle}/index.html`): links to every canto, with its commentary's title
-[index.html](index.html) | landing page
+[index.html](index.html) | landing page (with the note on LLM generation and post-review against printed commentaries, the links to the three canticles, and a link to the sister site [dante-la-el](https://7shi.github.io/dante-la-el/index-ja.html))
 [_sidebar.html](_sidebar.html) | shared sidebar/navigation include
 [static/](static/) | CSS copied as-is into `dist/`
 
