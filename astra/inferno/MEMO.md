@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Japanese translation (`astra/inferno/*.txt`) and commentary (`astra/inferno/*.md`), checked against older scholarly editions: Carlyle (`dante-la-el`: `texts/en/`) and Oelsner, Temple Classics (`dante-la-el`: `texts/en-oelsner/`). See also `dante-la-el/commentary/en/inferno/MEMO.md` for shared reference context.
+Review notes on the AI-generated Japanese translation (`astra/inferno/*.txt`) and commentary (`astra/inferno/*.md`), checked against older scholarly editions: Carlyle (`dante-la-el`: `texts/en/`) and Oelsner, Temple Classics (`dante-la-el`: `texts/en-oelsner/`). See also `dante-la-el/commentary/en/inferno/MEMO.md` for shared reference context. The commentary was fixed by them on 2026-12-25: each canto ends with a status of what was applied to it and what is still open. The translation (`*.txt`) has not been changed. The findings describe the text before the fixes, with its section ranges.
 
 Note: the reference editions are 100+ years old, so scholarly consensus may have shifted. A difference from them is not necessarily an error.
 
@@ -19,6 +19,21 @@ Points that run through the whole canticle. They are matters of consistency, not
   - Ulysses: `ウリッセ` (`26.txt`, `26.md`) vs. `ユリシーズ` (`27.md`).
   - Lucifer: `ルチフェロ` (commentaries on 11, 31–34) vs. `ルチフェル` (commentaries on 8, 34).
 - **Latin in the verse**: 34:1 (*Vexilla regis prodeunt inferni*) is translated into Japanese in `34.txt`, as in `en/`, `el/` and `eo/`.
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+
+- Dis is `ディーテ` (`ディース` changed in `10.md`); Ulysses is `ウリッセ` (`ユリシーズ` changed in `27.md`); Lucifer is `ルチフェロ` (`ルチフェル` changed in `08.md`).
+- `マーレボルジェ` and `マーレブランケ` / `マレボルジェ` and `マレブランケ` in the commentaries are aligned with each canto's `.txt`.
+
+Not applied:
+
+- Cross-canto variation between `マーレボルジェ` and `マレボルジェ` across cantos (left for the merge).
+
+Still open (`*.txt` is not changed):
+
+- Closing quotation marks (`。」` vs. `」。`), dialogue bracket splits/nesting, second-person pronouns and forms of address, and the Latin of 34:1 in the verse.
 
 ## Canto 1
 
@@ -96,6 +111,21 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §6: clarified that *lonza* refers to a leopard/lynx-like spotted beast (while noting the translation uses 「一頭の獣」); added Jeremiah v. 6 as the biblical source of the three beasts; added the political allegory (Florence, Royal House of France, Papal Curia) and the "worldly pleasure" reading of the leopard.
+- §8: added canonical quote block for ll. 61–63 and discussed *per lungo silenzio parea fioco* (Virgil's long neglect); added the nuance that Dante treated Julius Caesar as the first Roman emperor (*Convivio* iv. 4–5; *De Monarchia*).
+- §11: explained l. 100 (the she-wolf's alliances), l. 106 (*umile Italia*, *Aen.* iii. 522), ll. 107–108 (Camilla, Euryalus, Turnus, Nisus), and l. 111 (*invidia prima*, Wisdom ii. 24); clarified `フェルト` (coarse cloth) vs. `フェルトロ` (place-name reading Feltre/Montefeltro); added Uguccione della Faggiuola and Benedict XI among *veltro* candidates.
+- §12: added canonical quote block for ll. 115–117 and flagged the ambiguity of *seconda morte* (Rev. xx. 14).
+
+Not applied:
+- §5: discussion of the crux in l. 30 (*'l piè fermo sempre era 'l più basso*) (optional minor item).
+- §13: note on the minority reading of *la porta di san Pietro* (l. 134) as the gate of Paradise (optional minor item).
+
+Still open:
+- the translation points above (`01.txt` is not changed): l. 32 `一頭の獣` (*lonza*), l. 105 `フェルトロ` (*feltro*), l. 117 *seconda morte* commitment, ll. 11–12 `その時` repetition, l. 50 `満載`, l. 86 `授けてくださった`, l. 42 `〜に対して`, and ll. 107–108 mixed Latin/Greek name forms (`カミッラ` vs. `04.txt` l. 124 `カミラ`).
+
 ## Canto 2
 
 References:
@@ -165,6 +195,20 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §3: briefly noted l. 27 (*di sua vittoria e del papale ammanto*).
+- §4: cited Acts ix. 15 and added the medieval *Vision of St. Paul* alongside 2 Cor. xii.
+- §9: linked *il tuo fedele* (l. 98) to Dante's own eye trouble (*Vita Nuova*; *Convivio* iii. 9); noted l. 105 (*ch'uscì per te de la volgare schiera*); added canonical quote block for ll. 106–108 and discussed *su la fiumana ove 'l mar non ha vanto*.
+- §10: noted the alternative reading of *volse* (l. 116) as turning her weeping eyes away rather than toward Virgil.
+
+Not applied:
+- §4: discussion of the mind-changing simile in ll. 37–42 (optional minor item).
+
+Still open:
+- the translation points above (`02.txt` is not changed): l. 18 *il chi e 'l quale*, l. 116 *volse* ("toward me" vs. "away"), l. 98 `信仰する者` (*il tuo fedele*), l. 108 `ほとりで` (*su la fiumana*), ll. 133–134 exclamations, l. 24 `偉大なペトロ`, l. 57 `このような言葉を`, and l. 128 `太陽の光を浴びると`.
+
 ## Canto 3
 
 References:
@@ -230,6 +274,20 @@ No major errors found.
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §1: identified the "eternal things" created before Hell (ll. 7–8) as prime matter, angels, heavens, and elements (*Par.* vii. 130 ff.).
+- §2: harmonized prose with `03.txt` l. 12 `恐ろしく` and explained the dual sense of *duro* ("hard to understand" / "painful, frightening to bear").
+- §4: cited the *Voyage of St. Brandan* among extra-biblical traditions behind the neutral angels.
+- §8: added canonical quote block for ll. 100–105 (souls changing color, gnashing teeth, cursing God, parents, humanity, and birth) and noted Charon's fiery eyes and oar (ll. 99, 109–111).
+
+Not applied:
+- §6: Celestine V's 1313 canonization and alternative candidates such as Esau or Vieri de' Cerchi (optional minor items).
+
+Still open:
+- the translation points above (`03.txt` is not changed): l. 12 `恐ろしく` (*duro*), l. 34 `嘆き` (*modo*), l. 54 `許されない` (*indegna*), and l. 83 `年老いた髪を白くした`.
+
 ## Canto 4
 
 References:
@@ -291,6 +349,20 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §8: added the traditional allegorical reading of the *bel fiumicello* (l. 108) as Eloquence.
+- §10: identified Electra (l. 121), Lavinia (l. 126), and the four Roman women (Lucretia, Julia, Marcia, Cornelia).
+- §11: added canonical quote block for ll. 139–141 and glossed `トゥッリウス` = Cicero, Dioscorides, Orpheus, Linus, and moral Seneca.
+- §13: clarified l. 150 *l'aura che trema* as the outer part of Limbo trembling with sighs (echoing l. 27), before entering the darkness of Circle 2.
+
+Not applied:
+- §5: mention of the *Gospel of Nicodemus* as apocryphal source for the Harrowing of Hell (optional minor item).
+
+Still open:
+- the translation points above (`04.txt` is not changed): stray `「` at end of l. 85 (move to start of l. 86), l. 118 (*Colà diritto, sovra 'l verde smalto*), duplicate `彼は` in ll. 51–52, l. 69 `半球状に`, l. 124 `カミラ` vs. `01.txt` / `04.md` `カミッラ`, and cross-canto register (`君` vs. `お前`/`おまえ`/`あなた`).
+
 ## Canto 5
 
 References:
@@ -350,6 +422,19 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §3: noted *la ruina* (l. 34), traditionally linked to the earthquake at Christ's death.
+- §4: noted the medieval conflation of ancient Mesopotamian Babylon with Egyptian Babylon/Cairo in l. 60.
+- §9: cited Boethius (*Consolation of Philosophy* II, pr. 4) as the literal source of *Nessun maggior dolore* (ll. 121–123) alongside the discussion of Virgil as *il tuo dottore*.
+
+Not applied:
+- §1: citation of *Aeneid* vi. 432 for Minos (optional minor item).
+
+Still open:
+- the translation points above (`05.txt` is not changed): broken quotation marks in ll. 16–20 and ll. 112–120 (high priority), l. 82 `欲しい思い`, l. 83 `広げて` vs. *alzate*, and ll. 101/104 `へと捕らえました`.
+
 ## Canto 6
 
 References:
@@ -406,6 +491,17 @@ No major errors found.
 1. Fix the out-of-range quote block in `06.md` §1 (move ll. 19–21 and its paragraph into §2, or adjust section boundaries).
 2. Align the brief l. 4 quotation in `06.md` §1 prose with `06.txt` l. 4.
 3. Optional: note the traditional Dante/Cavalcanti guess for l. 73 (§5) and Arrigo de' Fifanti (§6).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- §1/§2 (build fix): moved the out-of-range ll. 19–21 quote block and its accompanying paragraph from §1 (`1～12行`) into §2 (`13～33行`) in chronological order between ll. 13–18 and ll. 25–27, and updated §2's heading.
+- §1: harmonized the brief prose quotation of l. 4 with `06.txt` (`新たな責め苦と、新たに苦しむ者たち`).
+- §5: noted the traditional identification of the "two just" (l. 73) as Dante and Guido Cavalcanti.
+- §6: noted the old commentators' guess of Arrigo de' Fifanti for Arrigo (l. 80).
+
+Still open:
+- the translation points above (`06.txt` is not changed): l. 2 `姻戚の二人`, l. 22 `怪物` (*vermo*), l. 42 *disfatto/fatto* wordplay, and l. 111 *aspetta*.
 
 ## Canto 7
 
@@ -466,6 +562,22 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- `07.md` §5: added canonical quote block for ll. 82–87 and brief notes on *come in erba l'angue* (l. 84, echoing Virgil *Ecl.* iii. 93 *latet anguis in herba*) and *li altri dèi* (l. 87, angelic Intelligences moving the celestial spheres, cf. *Conv.* ii. 5).
+- `07.md` §6: added canonical quote block for ll. 97–99 and a brief note explaining the elapsed-time cue (past midnight, roughly six hours after the evening departure in *Inf.* 2).
+
+Still open:
+- `07.txt` ll. 46–47: redundant double rendering of *coperchio / piloso* (`頭を覆うものを持たない` + `すなわち髪の覆いを欠く者たちで`).
+- `07.txt` l. 52: ambiguous sentence-final `な` in `むなしい考えを抱いているな。`.
+- `07.txt` l. 69: `その手に握っているとは` softens *tra branche* (claws/clutches).
+- `07.txt` l. 91: `これほど激しく責め立てられている者なのだ` drops the crucifixion image of *posta in croce*.
+- `07.txt` l. 103: `暗い紫の色よりも、なお黒かった` slightly lightens *persa* (purple-black).
+- `07.txt` l. 105: `険しい道を下り始めた。` drops the "strange / dreadful" nuance of *per una via diversa*.
+- `07.txt` l. 111: `怒りに傷ついた顔をしていた。` blurs *con sembiante offeso* (angry/indignant).
+- `07.txt` closing quotation punctuation inconsistency: `」。` (ll. 6, 39, 48, 51, 66, 69, 99) vs. `。」` (ll. 12, 126).
+
 ## Canto 8
 
 References:
@@ -515,6 +627,17 @@ No major errors found.
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- `08.md` §6: harmonized `ルチフェル` → `ルチフェロ` (kept `冥界神ディス` as-is).
+- `08.md` §7: added canonical quote block for ll. 97–99 and a brief note explaining that `七度にもとどまらず` (*più di sette*) is an idiom for "many times / countless times" rather than a literal count.
+
+Still open:
+- `08.txt` ll. 52, 70: vocative `先生` for *Maestro* differs in register from `わが師よ` / `師よ` used in neighboring cantos.
+- `08.txt` l. 127: `死を告げる銘文` shifts *la scritta morta* slightly toward "announcing death" rather than "dead / somber inscription".
+- `08.txt` ll. 97–98: `七度にもとどまらず` renders *più di sette* literally (now glossed in `08.md` §7).
+
 ## Canto 9
 
 References:
@@ -563,6 +686,15 @@ No major errors found.
 1. No urgent issues. Optionally harmonize sentence-final quotation punctuation (`」` vs `」。` / `。」`) across cantos.
 
 ---
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- No commentary changes needed (`09.md` line ranges, terminology, `ディーテ`, geographical notes, and Epicurean *contrapasso* scoping are all clean and consistent with `09.txt`).
+
+Still open:
+- `09.txt` l. 115: `まだら模様` slightly flattens the 3D unevenness of *varo*.
+- `09.txt` closing quotation punctuation: trailing `。` after `」` is omitted throughout (e.g. ll. 9, 18, 33, 54, 57, 75, 99, 126, 131), differing from `07.txt` and `08.txt`.
 
 ## Canto 10
 
@@ -618,6 +750,20 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- `10.md` intro & §1: harmonized `ディース` → `ディーテ` to match Cantos 8, 9, 11, and 12.
+- `10.md` §5: added the historical note that Guido Cavalcanti was Farinata's son-in-law (married to his daughter Beatrice).
+- `10.md` §10: harmonized `フリードリヒ二世` with `10.txt` l. 119 as `フェデリーコ二世（神聖ローマ皇帝フリードリヒ二世）` and added Cardinal Ottaviano degli Ubaldini's traditional saying ("If I have a soul, I have lost it for the Ghibellines").
+
+Not applied:
+- `10.md` §4 (ll. 49–50) and §8 (ll. 92–93) quote blocks were left verbatim to match `10.txt` until the source translation is updated (commentary quote translations must not diverge from `10.txt`).
+
+Still open:
+- `10.txt` ll. 49–50: missing closing `」` after `帰ってきました` and opening `「` before `一度目にも` (putting `私は彼に答えた。` inside Dante's speech); sync `10.md` §4 once fixed.
+- `10.txt` ll. 92–93: broken syntax (`案を……守ったのは`) inverting the meaning and duplicating `私だけだった` with `ただ一人`; sync `10.md` §8 once fixed.
+
 ## Canto 11
 
 References:
@@ -667,6 +813,18 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to the commentary:
+- `11.md` §3: added citation to Cicero, *De Officiis* i. 13 for the *forza* / *frode* distinction.
+- `11.md` §9: added specific citation `（第7巻第1章）` for Aristotle's *Nicomachean Ethics*.
+- `11.md` §11: added specific citations for Aristotle's *Physics* `（第2巻第2章）` and *Genesis* `（第2章15節、第3章19節）`.
+- `11.md` §12: clarified `コーロ` (*Caurus*) as corresponding to `訳の「北西風の方角」` and gave the approximate hour (`夜明け前の午前4～5時頃`, roughly two hours before sunrise). Note: astronomically, Pisces (*i Pesci*) rises on the eastern horizon while the Wain (*'l Carro*) lies over *Coro* (northwest), so the commentary states that accurately.
+
+Still open:
+- `11.txt` ll. 76–77: spurious mid-sentence `」` / `「` split caused by omitting `disse,` from l. 77.
+- `11.txt` l. 22 vs. l. 82: *malizia* rendered as `悪意` vs. `悪徳` (minor contextual distinction).
+
 ## Canto 12
 
 References:
@@ -714,6 +872,15 @@ Targets:
 #### Priority
 1. Fix the missing `」`/`「` around `ケンタウロスは言った。` in `12.txt` ll. 128–129.
 2. Unify `フォロス` (`12.txt` l. 72) and `ポロス（Folo）` (`12.md` §5).
+
+### Status (2026-12-25)
+
+Applied to the commentary:
+- `12.md` §3: bridged the prose paraphrase of ll. 38–39 with `12.txt` (`大勢の魂（原文 *la gran preda*、「大いなる獲物」）`).
+- `12.md` §5: harmonized `ポロス（Folo）` → `フォロス（Folo）` to match `12.txt` l. 72.
+
+Still open:
+- `12.txt` ll. 128–129: missing closing `」` before `ケンタウロスは言った。` and opening `「` before `承知しておくがよい、` (putting the narrative tag inside Nessus's quotation).
 
 ## Canto 13
 
@@ -765,6 +932,12 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+- **Applied in `13.md`**: Harmonized transliterations in prose with `13.txt` (`ストロパデス諸島` → `ストロファデス諸島` in §2; `ミノース` → `ミノス` in §8; bridged `ヤーコポ・ダ・サンタンドレーア（訳の「サント・アンドレーアのヤーコポ」）` in §10). Added brief historical notes on Iacopo da Santo Andrea's traditional execution by Ezzelino da Romano in 1239 (§10) and on the conflation of Attila with Ostrogoth king Totila (§11).
+- **Remaining / out of scope here (`13.txt` untouched)**: Syntactic mismatch at l. 125 (`〜でいっぱいになっていた` vs. `〜が駆けて来て、`) and minor phrasing nuance at l. 53 (`償いの代わりに`) remain for the verse pass.
+- **Validation**: 11 sections cleanly tiling `1～151`, 89 quoted lines verified against `13.txt` / canonical quotes, fullwidth `～` headings intact.
+
 ## Canto 14
 
 References:
@@ -815,6 +988,12 @@ Targets:
 3. Optional minor polish on `14.txt` ll. 16–18 word order.
 
 ---
+
+### Status (2026-12-25)
+
+- **Applied in `14.md`**: Harmonized `ブルリカメ` → `ブリカーメ` in §7. Quoted ll. 79–81 and explained *le peccatrici* ("sinful women / prostitutes," referencing the 1469 Viterbo edict) alongside the *pectatrici* ("flax-combers") variant reading, plus noted the Gate of Hell echo at ll. 86–87 (§7). Quoted ll. 121–129 in §12 and explained Dante's first question and Virgil's answer on the continuous leftward spiral descent (noting the commentators' roughly one-tenth-of-a-circle estimate per level as a geometric gloss rather than explicit in the text). Added a brief source note citing Albertus Magnus's *De Meteoris* for the Alexander episode (§4).
+- **Remaining / out of scope here (`14.txt` untouched)**: Optional word-order polish at ll. 16–18 and minor lexical nuances (ll. 9, 40) remain for the verse pass.
+- **Validation**: 13 sections cleanly tiling `1～142`, 72 quoted lines verified against `14.txt` / canonical quotes, fullwidth `～` headings intact.
 
 ## Canto 15
 
@@ -868,6 +1047,12 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+- **Applied in `15.md`**: Harmonized `「親方」` → `「工匠」` (§1) and `フランチェスコ・ダックルソ` → `フランチェスコ・ダッコルソ` (§9) with `15.txt`. Added brief geographical glosses for Wissant/Bruges (§1) and biographical detail on Francesco d'Accorso (Bologna/Oxford jurist) plus named **Pope Boniface VIII** as "the servant of servants" (*servus servorum*) who translated Bishop Andrea de' Mozzi in 1295 (§9). Quoted ll. 67–69 and explained the *orbi* ("blind") proverb for Florentines (§6). Quoted ll. 97–99 and explained Virgil's commendation *Bene ascolta chi la nota* (linked to *Aen.* v. 710) (§8). Mentioned Brunetto's Italian *Tesoretto* alongside *Li Livres dou Trésor* (§10).
+- **Remaining / out of scope here (`15.txt` untouched)**: Missing closing/opening `」`/`「` breaks around `私は彼に答えた。` at ll. 49–50 and ll. 79–80 remain for the verse pass.
+- **Validation**: 11 sections cleanly tiling `1～124`, 75 quoted lines verified against `15.txt` / canonical quotes, fullwidth `～` headings intact.
+
 ## Canto 16
 
 References:
@@ -914,6 +1099,12 @@ Targets:
 2. Minor consistency polish on `礼節と武勇` vs. `礼節と武徳・力量`, and check `」、` at `16.txt` ll. 29, 79, 115.
 
 ---
+
+### Status (2026-12-25)
+
+- **Applied in `16.md`**: Harmonized `「礼節と武徳・力量」` → `「礼節と武勇」` in §5 to match `16.txt` l. 67. Quoted ll. 100–102 in §7 and annotated the *ove dovea per mille esser recetto* crux, contrasting the translation's "thousand steps/cascades" reading with the traditional monastery/Guidi settlement "refuge for a thousand" reading (Boccaccio, Carlyle, Oelsner). Added brief historical notes on Guido Guerra's service through Benevento (1266) and Tegghiaio Aldobrandi's Adimari lineage (§3).
+- **Remaining / out of scope here (`16.txt` untouched)**: Minor closing-quote comma style (`」、`) at ll. 29, 79, and 115 remains for the verse pass.
+- **Validation**: 11 sections cleanly tiling `1～136`, 63 quoted lines verified against `16.txt` / canonical quotes, fullwidth `～` headings intact.
 
 ## Canto 17
 
@@ -963,6 +1154,12 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+- **Applied in `17.md`**: No edits required. All transliterations, section line ranges, quote blocks, and scholarly interpretations are already consistent with `17.txt` and the review memo.
+- **Remaining / out of scope here (`17.txt` untouched)**: Unifying closing-quote punctuation (`」。` → `。」` at ll. 30, 42, 73, 84, 99), removing the redundant comma before `と` at l. 38, and optional review of *onde* at l. 130 remain for the verse pass.
+- **Validation**: 9 sections cleanly tiling `1～136`, 59 quoted lines verified against `17.txt` / canonical quotes, fullwidth `～` headings intact.
+
 ## Canto 18
 
 References:
@@ -1011,6 +1208,12 @@ Targets:
 1. Fix nested quote brackets at `18.txt` l. 61 (`「シーパ」` → `『シーパ』`) and drop the redundant `師は` at l. 83.
 2. Add notes in `18.md` §4 on the l. 51 *Salse* pun and the demon's closing line (ll. 64–66, *da conio*).
 3. Align `カッチャネミコ` (`18.txt` l. 50) vs. `カッチャネミーコ` (`18.md` §4).
+
+### Status (2026-12-25)
+
+- **Applied in `18.md`**: Harmonized `ヴェネディコ・カッチャネミーコ` → `ヴェネディコ・カッチャネミコ` in §4 to match `18.txt` l. 50. Quoted ll. 50–51 and explained the *Salse* pun (literally "pungent sauces/pickles," echoing the ravine outside Bologna where criminals' bodies were flung) (§4). Quoted ll. 64–66 and explained the demon's whip and *femmine da conio*, noting both "to make money of" (`金づるになる`) and the modern *coniare* = "to deceive/dupe" debate (§4). Added the Janiculum alternative alongside Monte Giordano (§2).
+- **Remaining / out of scope here (`18.txt` untouched)**: Nested brackets `「シーパ」` → `『シーパ』` at l. 61 and redundant `師は` at l. 83 remain for the verse pass (existing quoted lines in `18.md` were left verbatim to match `18.txt` / canonical quotes).
+- **Validation**: 9 sections cleanly tiling `1～136`, 68 quoted lines verified against `18.txt` / canonical quotes, fullwidth `～` headings intact.
 
 ## Canto 19
 
@@ -1062,6 +1265,18 @@ Targets:
 1. Remove the premature quote split between l. 54 and l. 55 in `19.txt`.
 2. Realign section boundaries in `19.md` for §6/§7 (`67～72行` / `73～87行`) and §11/§12 (`112～117行` / `118～133行`).
 3. Minor wording polish in `19.txt` (`背負っていた荷` l. 130, `教父` l. 117, heavy syntax ll. 100–102).
+
+### Status (2026-12-25)
+
+- **Applied (`19.md`)**:
+  - Realigned §6/§7 from `67～81行` / `82～87行` to `67～72行` / `73～87行`; quoted canonical ll. 73–81 in §7 and noted Boniface VIII's ~11-year stay (1303–1314) and Clement V's secular name (Bertrand de Got).
+  - Realigned §11/§12 from `112～120行` / `121～133行` to `112～117行` / `118～133行`; quoted canonical ll. 118–120 in §12.
+  - §4 (`22～48行`): quoted canonical ll. 28–30 (flames running on oiled surfaces) and added brief coverage of ll. 28–30, 31–39, and 40–48.
+  - §10: added the alternative traditional reading of the seven heads as "seven virtues" (`七つの徳`).
+  - Verified: 12 sequential sections tiling `1..133` with fullwidth `～` (U+FF5E), all 90 quote pairs matching `19.txt` verbatim and strictly inside their section ranges. `19.txt` contains neither `マーレボルジェ` nor `マレボルジェ`; intro keeps `悪の濠（マーレボルジェ）`.
+- **Remaining (`19.txt`, not modified)**:
+  - Premature quote split between l. 54 and l. 55 (`」` / `「`).
+  - Minor wording polish items (`教父` l. 117, `背負っていた荷` l. 130, syntax ll. 100–102).
 
 ## Canto 20
 
@@ -1117,6 +1332,18 @@ Targets:
 2. Bridge `カルカンテ` (`20.txt` l. 110) / `カルカス` (`20.md` §10).
 3. Optionally realign §3/§4 (`25～30行` / `31～39行`) and §6/§7 (`46～51行` / `52～60行`), and mention *Purg.* XXII.113.
 
+### Status (2026-12-25)
+
+- **Applied (`20.md`)**:
+  - Fixed §9 typo `カザロルディ` → `カザローディ` (adding year `1272` and Pinamonte's family name `ボナコルシ`), and added summary of ll. 100–105 ("extinguished coals" reply and request to see notable souls).
+  - Bridged `カルカンテ（ギリシア語形カルカス）` / `カルカンテ（カルカス）` in §10 to match `20.txt` l. 110.
+  - Realigned §3/§4 from `25～36行` / `37～39行` to `25～30行` / `31～39行`; quoted canonical ll. 31–36 in §4 and replaced `原文の少し前では` with direct `(35～36行)` reference.
+  - Realigned §6/§7 from `46～54行` / `55～60行` to `46～51行` / `52～60行`; quoted canonical ll. 52–54 in §7, described Manto's loosened hair covering her breasts, and noted the *Purgatorio* XXII.113 Limbo discrepancy.
+  - §8: spelled out the three bishoprics (Trent, Brescia, Verona; ll. 67–69) and Peschiera's defense against Brescia and Bergamo (ll. 70–71).
+  - Verified: 12 sequential sections tiling `1..130` with fullwidth `～` (U+FF5E), all 73 quote pairs matching `20.txt` verbatim and strictly inside their section ranges. Intro keeps `悪の嚢（マーレボルジェ）` (`20.txt` contains neither `マーレボルジェ` nor `マレボルジェ`).
+- **Remaining (`20.txt`, not modified)**:
+  - Minor wording polish items (l. 113 `箇所` as subject, repeated `境` at ll. 124–126).
+
 ## Canto 21
 
 References:
@@ -1171,6 +1398,20 @@ Targets:
 2. Unify `マーレボルジェ` / `マーレブランケ` spelling between `21.txt` and `21.md`.
 3. Optionally note inner `『』` in `21.txt` l. 42 and add brief glosses in `21.md` (Martino Bottaio, *altra volta* / *Inf.* IX, 7 a.m. / *Conv.* IV.23, *convolto* pun).
 
+### Status (2026-12-25)
+
+- **Applied (`21.md`)**:
+  - Harmonized `マレボルジェ` → `マーレボルジェ` (intro) and `マレブランケ` → `マーレブランケ` (§11) to match `21.txt` ll. 5 and 37.
+  - §4: glossed `マーレブランケ` on first appearance (l. 37) and noted Buti's traditional (unconfirmed) identification of the Lucchese elder as Martino Bottaio.
+  - §5: noted the older/ambiguous reading of `convolto` (l. 46) as arched/bowed back, creating ironic wordplay with *Santo Volto* (l. 48).
+  - §7: clarified Virgil's *altra volta* (l. 63) as his prior descent (*Inf.* IX) and referenced the fierce-dogs simile (ll. 67–71).
+  - §10: added citations to *Matt.* 27:51, *Inf.* XII.37–45, and *Convivio* IV.23 (placing the scene around 7 a.m.).
+  - §11: quoted canonical ll. 121–129 (remaining six demons and Dante's plea to proceed unescorted).
+  - Verified: 12 sequential sections tiling `1..139` with fullwidth `～` (U+FF5E), all 72 quote pairs matching `21.txt` verbatim and strictly inside their section ranges.
+- **Remaining (`21.txt`, not modified)**:
+  - Missing closing/opening quotation marks `」` / `「` at ll. 78–79.
+  - Minor items: inner `「...」` instead of `『...』` at l. 42, omitted pronoun *li* at l. 78, `divin' arte` flattened at l. 16.
+
 ## Canto 22
 
 References:
@@ -1218,6 +1459,18 @@ Targets:
 1. Fix `大柄な隊長` → e.g., `偉そうな隊長` / `大隊長` / `隊長殿` for *'l gran proposto* in `22.txt` l. 94.
 2. Minor polish in `22.txt` (l. 67 `そのあたりの出だった`, kanji `海豚`/`獺`).
 
+### Status (2026-12-25)
+
+- **Applied (`22.md`)**:
+  - Confirmed `マーレボルジェ` / `マーレブランケ` already align with `22.txt` (l. 100).
+  - §6: glossed `latino` = Italian (l. 65), noted the legal nuance of *di piano* (l. 85), and added traditional accounts of Gomita's hanging by Nino Visconti and Michel Zanche's murder by Branca d'Oria (*Inf.* XXXIII.134–147) while keeping the distinction between tradition and text.
+  - §7: quoted canonical ll. 97–102 (offer to summon Tuscans and Lombards) and summarized Farfarello's threat and Barbariccia's rebuke (ll. 91–96).
+  - §10: expanded the summary of ll. 145–150 (Barbariccia dispatching four demons to the opposite bank to rescue the pair trapped in the pitch crust).
+  - Verified: 10 sequential sections tiling `1..151` with fullwidth `～` (U+FF5E), all 68 quote pairs matching `22.txt` verbatim and strictly inside their section ranges.
+- **Remaining (`22.txt`, not modified)**:
+  - `大柄な隊長` for *'l gran proposto* at l. 94.
+  - Minor polish items at ll. 60, 67, and kanji `海豚`/`獺` (ll. 19, 36).
+
 ## Canto 23
 
 References:
@@ -1264,6 +1517,18 @@ Targets:
 1. Decide l. 141 in `23.txt`: align `向こうで` with the base text's *di qua* (`こちらで`).
 2. Realign §7/§8 (`103～108行` / `109～132行`) and add brief coverage of ll. 68–87 (§5) and Virgil's astonishment at ll. 124–126 (§8).
 3. Unify `マレブランケ` (`23.txt`) vs. `マーレブランケ` (`23.md`).
+
+### Status (2026-12-25)
+
+- **Applied (`23.md`)**:
+  - Harmonized `マーレブランケ` → `マレブランケ` (§1) to match `23.txt` l. 23 (`23.txt` contains neither `マーレボルジェ` nor `マレボルジェ`; intro keeps `マーレボルジェ`).
+  - §5 (`61～87行`): quoted canonical ll. 70–72 and 76–78 and added prose covering ll. 68–87 (the painfully slow left-hand procession, Dante's request, Tuscan recognition, waiting and the friars' silent *occhio bieco*).
+  - Realigned §7/§8 from `103～114行` / `115～132行` to `103～108行` / `109～132行`.
+  - §8: quoted canonical ll. 109–114 (broken-off remark and first sight of Caiaphas writhing/blowing into his beard) and ll. 124–126 (Virgil's *maravigliar*); explained Virgil's marveling over Caiaphas as stemming from both the ignominy of the punishment and the fact that Virgil's earlier descent (*Inf.* IX.22–27, XXI.63) preceded Christ's Passion, when Caiaphas was not yet there.
+  - Verified: 11 sequential sections tiling `1..148` with fullwidth `～` (U+FF5E), all 83 quote pairs matching `23.txt` verbatim and strictly inside their section ranges.
+- **Remaining (`23.txt`, not modified)**:
+  - l. 141 renders *di là* (`向こうで`) instead of the base Italian text's *di qua*.
+  - Minor omission of *pria* at l. 120.
 
 ## Canto 24
 
@@ -1318,6 +1583,22 @@ Targets:
 3. Add a brief explanation of Malebolge's inward slope (ll. 34–40) in `24.md` §3, and optionally realign §3/§4 (`22～42行` / `43～60行`) and §12/§13 (`127～139行` / `140～151行`).
 4. Unify `マレボルジェ` (`24.txt`) vs. `マーレボルジェ` (`24.md`).
 
+### Status (2026-12-25)
+
+- **Applied (`24.md`)**:
+  - Harmonized `マーレボルジェ` → `マレボルジェ` (intro) to match `24.txt` l. 37.
+  - §1: added a brief parenthetical noting *penna* (l. 6) strictly refers to a writer's/copyist's quill pen (matching *assempra*, l. 4), without altering the quote block.
+  - Realigned §3/§4 from `22～45行` / `46～60行` to `22～42行` / `43～60行`.
+  - §3: quoted canonical ll. 34–40 and explained Malebolge's inward slope toward the central well (*bassissimo pozzo*), making each inner bank shorter and lower than the outer bank (explaining how Dante completes the climb).
+  - §4: quoted canonical ll. 43–45 (Dante collapsing out of breath) before ll. 46–54.
+  - §11: noted early commentators identify Vanni Fucci's father as Fucci de' Lazari.
+  - Realigned §12/§13 from `127～141行` / `142～151行` to `127～139行` / `140～151行`; noted early commentators' mention of Rampino de' Foresi as the falsely accused and normalized `1292〜1293` to fullwidth `～` (U+FF5E); quoted canonical ll. 140–142 in §13.
+  - Verified: 13 sequential sections tiling `1..151` with fullwidth `～` (U+FF5E), all 89 quote pairs matching `24.txt` verbatim and strictly inside their section ranges.
+- **Remaining (`24.txt`, not modified)**:
+  - Premature quote splits at ll. 54–55 and ll. 139–140.
+  - Awkward mixed syntax at l. 85 (`誇るがよいなどと思うな`).
+  - Minor wording items at ll. 2 (`整え`), 6 (`絵筆`), and 7 (`若い農夫`).
+
 ## Canto 25
 
 References:
@@ -1370,6 +1651,17 @@ No major errors found.
 3. Minor (series-wide): unify the gloss for *Malebolge* across Cantos 25–29.
 
 ---
+
+### Status (2026-12-25)
+
+Applied to `25.md`:
+- **§1**: Linked the prose gloss *フィーケ（fiche）* directly to the quoted translation at l. 2 (`卑猥な侮辱のしるし`).
+- **§3**: Added canonical quote ll. 31–33 (completing Virgil's Cacus speech); glossed `l'acerbo` (l. 18); contrasted *Aeneid* viii (*semihomo*, strangulation) with Livy i. 7 and Ovid *Fasti* i (Hercules killing Cacus with a club); noted the literal sense of *e non sentì le diece* (l. 33).
+- **§8**: Harmonized `口笛のような音を立てて` to `しゅうしゅうと音を立てて`, matching `25.txt` l. 137.
+- **§10**: Added context on the noble origins and Black/White faction balance among the five Florentine thieves (Cianfa, Agnello vs. Buoso, Francesco, nicknamed *il Guercio*).
+
+Deferred (`25.txt` untouched in this commentary-only pass):
+- Minor paraphrase smoothing at l. 33 (*e non sentì le diece*).
 
 ## Canto 26
 
@@ -1429,6 +1721,18 @@ No major errors found.
 4. Minor: smooth the `残されていない...残された` repetition in `26.txt` ll. 114–115 and consider noting the interpretive option for *a l'ira* (l. 57).
 
 ---
+
+### Status (2026-12-25)
+
+Applied to `26.md`:
+- **Intro**: Standardized `マレボルジェ` to `マーレボルジェ`.
+- **§1**: Added Cardinal Nicholas of Prato and the 1304 Florentine disasters (interdict, Carraia bridge collapse, great fire) alongside the neighboring-town reading of Prato at l. 9.
+- **§2**: Added canonical quote ll. 13–15 and a brief note on the *iborni* vs. *i borni* textual crux at l. 14.
+- **§4**: Noted the alternative reading of *a l'ira* (l. 57) as the heroes' own wrath/enmity alongside the divine-wrath translation.
+- **§7**: Named Mount Calpe and Mount Abyla for the Pillars of Hercules and mentioned Seville and Ceuta (ll. 110–111).
+
+Deferred (`26.txt` untouched in this commentary-only pass):
+- Checking *iborni* vs. *i borni* (l. 14), *a l'ira* (l. 57), *invola* verbal echo (l. 42), and the `残されていない…残された` repetition (ll. 114–115).
 
 ## Canto 27
 
@@ -1492,6 +1796,20 @@ Targets:
 
 ---
 
+### Status (2026-12-25)
+
+Applied to `27.md`:
+- **Intro / §1 / §10**: Standardized `マレボルジェ` to `マーレボルジェ` and harmonized `ユリシーズ` to `ウリッセ` (matching `26.txt` and `26.md`).
+- **§2**: Added canonical quote ll. 19–21 and explained Virgil's Lombard phrase *Istra ten va, più non t'adizzo* (l. 21) and Mantuan background.
+- **§3**: Updated the Romagna table to name Pope Martin IV and John of Appia for Forlì (1282) and added the geographical reading (Guelf Florence vs. Ghibelline Romagna) for *da la state al verno* (l. 51).
+- **§5**: Added canonical quote ll. 79–81 and cross-referenced Dante's nautical old-age metaphor and praise of Guido in *Convivio* iv. 28.
+- **§6**: Added canonical quote ll. 88–90 and explained Acre's fall (1291) and Christians trading in the Sultan's land.
+- **§9**: Noted the parallel angel-vs.-devil contest over Guido's son Buonconte (*Purg.* v).
+
+Deferred (`27.txt` untouched in this commentary-only pass):
+- **High**: Fixing the five nested quotation marks inside Guido's speech (ll. 100–105, 108–111, 114–120, 122–123, 127) from `「...」` to `『...』`.
+- Minor dash/comma smoothing at ll. 8–9.
+
 ## Canto 28
 
 References:
@@ -1546,6 +1864,16 @@ No major errors found.
 3. Minor: optionally add Benevento (1266), Conradin (1268), and *Vercelli–Marcabò* / Rimini glosses in `28.md` §2 and §7.
 
 ---
+
+### Status (2026-12-25)
+
+Applied to `28.md`:
+- **§2**: Named Charles of Anjou, Benevento (1266), and Conradin at Tagliacozzo (1268), and harmonized `老アラール` to `老いたアラルド（フランス名エラール・ド・ヴァレリー、老アラール）` (matching `28.txt` l. 18).
+- **§6**: Named Fra Dolcino's movement (`使徒兄弟団`, Apostolic Brothers) and Margaret of Trent.
+- **§7**: Glossed the Po Valley span *Vercelli a Marcabò* (l. 75) and explicitly identified *la terra* (l. 86) as Rimini.
+
+Deferred (`28.txt` untouched in this commentary-only pass):
+- Minor word-order smoothing and duplicate `加わったとしても` in ll. 15–18.
 
 ## Canto 29
 
@@ -1607,6 +1935,20 @@ No major errors found.
 3. Minor: in `29.md` §2 and §9, add Geri's exact kinship (father's cousin), the *brigata spendereccia* name, and align `莫大な財産` with `29.txt` l. 131's `広大な地所`.
 4. Minor (series-wide): unify *Malebolge* glosses across Cantos 25–29.
 
+### Status (2026-12-25)
+
+Applied to `29.md`:
+- **Intro**: Standardized `マレボルジェ` to `マーレボルジェ`.
+- **§1**: Added canonical quote ll. 7–9 and explained the 22-mile circumference of the ninth bolgia (l. 9, contrasted with 11 miles in Canto 30) and the time of day at l. 10 (early afternoon, ~1 p.m. on Holy Saturday, ~6+ hours after moonset in Canto 20).
+- **§2**: Specified Geri del Bello's kinship (Dante's father's cousin / son of Alighiero's brother Bello) and the tradition of vengeance ~30 years later.
+- **§4**: Noted the active sense of *qui registra* (l. 57, infallible Justice recording falsifiers).
+- **§6**: Commented on the mordant irony of Virgil's wish *se l'unghia ti basti / etternalmente* (ll. 89–90).
+- **§8**: Noted the early commentators' account that Griffolino took money from Albero before being denounced.
+- **§9**: Named *brigata spendereccia* (noting Lano from *Inf.* xiii), harmonized `莫大な財産` to `広大な地所` (matching `29.txt` l. 131), and noted the *la gran fonda* / *la gran fronda* variant.
+
+Deferred (`29.txt` untouched in this commentary-only pass):
+- Active phrasing for *qui registra* (l. 57), repetition in ll. 88–89, and minor wording refinements at ll. 26, 41, 85.
+
 ## Canto 30
 
 References:
@@ -1662,6 +2004,18 @@ Targets:
 1. **Medium**: Fix the garbled causative syntax in `30.txt` l. 44 (`falsificare in sé Buoso Donati`).
 2. **Low**: Change `悪党` to `悪魔` in `30.txt` l. 117 (`alcun altro demonio`).
 3. **Low**: Gloss `一オンチャ` as a unit of length (~inch) and optionally add brief notes on Capocchio, Griffolino, and the Bolgia measurements (ll. 86–87) in `30.md`; tidy the back-to-back `結び` headings.
+
+### Status (2026-12-25)
+
+- **Applied (`30.md`)**:
+  - Added canonical quote block for ll. 28–33 and identified Capocchio (Canto 29, burned in Siena in 1293) and Griffolino d'Arezzo (`l'Aretin`, Canto 29) in §2; glossed `folletto` (l. 32) and clarified *falsificare in sé Buoso Donati* (l. 44) in prose.
+  - Harmonized `マエストロ・アダモ` to `親方アダモ` (noting Italian *maestro Adamo*) in §3 to match `30.txt`.
+  - Added canonical quote block for ll. 82–87 in §6, glossed `一オンチャ` (*un'oncia*, l. 83) as a unit of length (~1 inch), and noted the geometric/proportional inconsistency between the tenth bolgia's measurements (11 miles circumference, >= half-mile width, ll. 86–87) and the ninth bolgia's 22 miles (Canto 29, l. 9).
+  - Glossed `leppo` (l. 99) in §7 as acrid greasy smoke of burning fat/oil, and noted `alcun altro demonio` (l. 117) as "any other demon" in §8.
+  - Removed the duplicated `結び` prefix from the §12 heading (`## 12. 「低い欲望」から視線を引き上げる（142～148行）`).
+- **Still open (`30.txt` — out of scope)**:
+  - **Medium**: Fix garbled causative syntax in l. 44 (`falsificare in sé Buoso Donati`).
+  - **Low**: Change `悪党` to `悪魔` in l. 117 (`alcun altro demonio`); optionally refine `leppo` (l. 99) and `folletto` (l. 32).
 
 ## Canto 31
 
@@ -1721,6 +2075,20 @@ Targets:
 2. **Medium**: Move `」` from **l. 69** to the end of **l. 67** in `31.txt` (and remove the inline editorial bracket `〔意味の通じない叫び〕` from the verse line, updating `31.md` §6 accordingly).
 3. **Low**: Smooth l. 86 (and optionally ll. 61–62), gloss `五アッラ`, and add brief notes in `31.md` on the pine cone of St. Peter's / Frisians (ll. 58–66), Briareus (l. 98), Lucan's *Pharsalia*, and Tityos/Typhon (l. 124).
 
+### Status (2026-12-25)
+
+- **Applied (`31.md`)**:
+  - Harmonized `アダモ親方` to `親方アダモ` in §1 to match `30.txt` and `30.md`.
+  - Added canonical quote block for ll. 58–66 in §5 with commentary on the bronze pine cone of St. Peter's (l. 59), the biblical echo of *perizoma* (Genesis 3:7, l. 61), the three tall Frisians (l. 64), and `trenta gran palmi` (l. 65).
+  - Added prose notes clarifying the original quotation boundaries of l. 67 (Nimrod's cry vs. ll. 68–69 narration, and that `〔意味の通じない叫び〕` is an editorial gloss) in §6 and of ll. 91–96 (`disse 'l mio duca` parenthetical splitting Virgil's speech) in §7, without altering existing quote lines.
+  - Added classical background for Briareus (l. 98: Virgil *Aeneid* X.565–568, Statius *Thebaid* II.596) and noted how Dante alters him in ll. 103–105 to resemble Ephialtes.
+  - Added canonical quote block for ll. 112–114 in §8 and glossed `五アッラ` (*cinque alle*, ~5.5–6 m Flemish cloth measure).
+  - Added canonical quote block for ll. 124–126 in §9, cited Lucan's *Pharsalia* IV.588–660 as the source for Antaeus and Scipio's victory at Zama, and identified Tityos and Typhon (l. 124).
+- **Still open (`31.txt` — out of scope)**:
+  - **High**: Fix broken quotation brackets in ll. 91–96 (and re-sync mirrored quote in `31.md` §7).
+  - **Medium**: Move `」` from l. 69 to the end of l. 67 and remove the inline editorial bracket `〔意味の通じない叫び〕` (and re-sync mirrored quote in `31.md` §6).
+  - **Low**: Smooth passive phrasing on l. 86 (and optionally ll. 61–62).
+
 ## Canto 32
 
 References:
@@ -1775,6 +2143,16 @@ Targets:
 1. **Low**: Change nested `「...」` in `32.txt` ll. 116–117 to `『...』` (matching l. 118).
 2. **Low**: Reconcile minor proper-noun spelling differences (`カルリン`/`カルリーノ`, `ガネッローネ`/`ガヌロン`, `メナリッポス`/`メラニッポス`) and standardize `」。` vs `。」` across the cantos.
 3. **Low**: Add brief notes in `32.md` §5 for Mordred, Focaccia, Sassol Mascheroni, and Camiscion's own crime (and optionally Tambernicchi/Pietrapana in §3).
+
+### Status (2026-12-25)
+
+- **Applied (`32.md`)**:
+  - Briefly located Mount Pietrapana (Apuan Alps / Pania della Croce) and Mount Tambernicchi (Balkans / Slavonia–Dalmatia theories) in §3 (ll. 28–29).
+  - Added canonical quote block for ll. 61–69 in §5 and identified Mordred (Arthur's lance piercing chest and shadow, ll. 61–62), Focaccia de' Cancellieri of Pistoia (l. 63), Sassol Mascheroni (l. 65), Camiscion de' Pazzi's murder of Ubertino (l. 68), and Carlino de' Pazzi (l. 69, Piantravigne 1302).
+  - Harmonized proper-noun cross-references to match `32.txt`: `カルリン（カルリーノ・デ・パッツィ）` (§5), `ガネッローネ` (noting French `ガヌロン`, §8), and `メナリッポス` (noting Greek `メラニッポス`, §9).
+- **Still open (`32.txt` — out of scope)**:
+  - **Low**: Change nested `「...」` in ll. 116–117 to `『...』` (matching l. 118).
+  - **Low**: Standardize quote-period style (`」。` vs `。」`) across Cantos 30–34; optionally tighten `蛙` repetition in ll. 31–33.
 
 ## Canto 33
 
@@ -1833,6 +2211,19 @@ Targets:
 3. **Low**: Smooth ll. 59–60 and optionally sharpen l. 117 (`行く羽目になろうとも`) and remove inline `（はい）` from l. 80.
 4. **Low**: In `33.md`, add brief notes naming Gaddo (distinguishing the two sons from two grandsons), glossing *Muda*, citing 1285 for Alberigo, and cross-referencing Michele Zanche (Canto 22).
 
+### Status (2026-12-25)
+
+- **Applied (`33.md`)**:
+  - Specified the 1288–1289 chronology (July 1288 arrest to ~March 1289 death) in §2.
+  - Added canonical quote block for ll. 22–27 in §3, explaining the *Muda* (Gualandi Tower, moulting cage / Tower of Hunger) and `più lune` (~8 months of imprisonment).
+  - Added canonical quote block for ll. 67–69 in §6 naming Gaddo as the first to die on the fourth day, and in §7 explicitly distinguished the two sons (Gaddo l. 68, Uguiccione l. 89) from the two grandsons (Anselmuccio l. 50, Brigata/Nino l. 89).
+  - Added note on `dove 'l sì suona` (l. 80, *De Vulgari Eloquentia* I.8) in §7.
+  - Added the year (1285) and victims (Manfredo and Alberghetto) of Fra Alberigo's banquet murder in §10.
+  - Cross-referenced Michele Zanche (l. 144) to Inferno Canto 22 (l. 88, barrators of the fifth bolgia) in §12.
+- **Still open (`33.txt` — out of scope)**:
+  - **Medium**: Remove the premature `」` / `「` split between l. 147 and l. 148 inside Fra Alberigo's uninterrupted speech.
+  - **Low**: Change nested `「...」` in ll. 23, 51, 61–63, 69 (and re-sync mirrored quotes in `33.md` §§4–5) to `『...』`, and add the missing `。` on l. 63; optionally smooth ll. 59–60, sharpen l. 117, and remove inline `（はい）` from l. 80.
+
 ## Canto 34
 
 References:
@@ -1885,3 +2276,15 @@ Targets:
 1. **Medium**: Drop the redundant subject `師は、` in `34.txt` **l. 79**.
 2. **Low**: Smooth the present/past tense shift on `34.txt` **l. 128** (`等しい`) and make comma placement around `」` consistent (ll. 3, 61, 82).
 3. **Low**: In `34.md`, add **Venantius Fortunatus** (§1), the 24-hour mark at **ll. 68–69** (§7), a note on **`a mezza terza`** (7:30 vs 9:00 AM) and explicit mention of **Jerusalem** (§9).
+
+### Status (2026-12-25)
+
+- **Applied (`34.md`)**:
+  - Named Venantius Fortunatus (6th-century poet and bishop of Poitiers) and the Good Friday / Holy Week liturgical setting of *Vexilla regis prodeunt* in §1 (l. 1).
+  - Added canonical quote block for ll. 68–69 in §7, explaining Saturday evening twilight (~6 p.m., Jerusalem time) as completing 24 hours in Hell and setting up the time jump at l. 96.
+  - Added canonical quote block for ll. 94–96 in §9, glossing *a mezza terza* (`朝の七時半` following Oelsner vs. ~9:00 a.m. in Carlyle / *Convivio* IV.23).
+  - Added canonical quote block for ll. 112–115 in §9, explicitly identifying Jerusalem (*Ezekiel* 5:5) as the zenith (*colmo*) of the northern hemisphere opposite Mount Purgatory.
+  - Noted the two readings of *la tomba* (l. 128: entire depth of Hell vs. cavern holding Satan's lower body) in §11.
+- **Still open (`34.txt` — out of scope)**:
+  - **Medium**: Drop redundant double subject `師は、` in l. 79.
+  - **Low**: Smooth the present/past tense shift on l. 128 (`等しかった` → `等しい`) and standardize comma placement around `」` (ll. 3, 61, 82).
