@@ -1,6 +1,6 @@
 # Review Memo
 
-Review notes on the AI-generated Japanese translation (`astra/inferno/*.txt`) and commentary (`astra/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics), which are in `dante-la-el` (`texts/en/` and `texts/en-oelsner/`). This memo replaces the one written before the merge. Nothing found here has been fixed yet.
+Review notes on the AI-generated Japanese translation (`astra/inferno/*.txt`) and commentary (`astra/inferno/*.md`) of all 34 cantos, made on 2026-12-26 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` b1f5236e, `dante-commentary` a0744b0). The two were read against each other, against the other three languages, against the base text, and against Carlyle and Oelsner (Temple Classics), which are in `dante-la-el` (`texts/en/` and `texts/en-oelsner/`). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-26: each canto with findings ends with a status of what was applied and what was not. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, `dante-la-el/commentary/en/inferno/MEMO.md`; “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
@@ -34,6 +34,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **line 56**: with the same clause as the English.
+
 ## Canto 2
 
 References:
@@ -57,6 +62,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 16.
+
+Not applied:
+- **l. 116**: a choice between two possible readings, which commentary §9 explains and names as that of the translation; `PLAN.md` gives this line as an example of a reading to respect.
+
 ## Canto 3
 
 References:
@@ -78,6 +91,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 34**: as 「この惨めなありさまに／身を置いているのは、」 (ll. 34–35), so that 「ありさま」 is not said twice.
 
 ## Canto 4
 
@@ -124,6 +142,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 104.
+- **line 134**: applied; the queen is now named too (王妃グィネヴィア).
+
 ## Canto 6
 
 References:
@@ -145,6 +169,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 44.
 
 ## Canto 7
 
@@ -168,6 +197,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 52**: as 「それはむなしい考えというものだ。」
+
 ## Canto 8
 
 References:
@@ -189,6 +223,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 125, line 115.
 
 ## Canto 9
 
@@ -234,6 +273,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 63**: kept, since Beatrice was chosen for all four; English and Esperanto were changed.
+
 ## Canto 11
 
 References:
@@ -257,6 +301,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 82, l. 83, lines 84, 91, 121**: 「無節制」, the word of cantos 5, 8 and 13.
+- **l. 22, l. 82**: 「悪意」 in both lines and in line 91.
+
 ## Canto 12
 
 References:
@@ -278,6 +328,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 23.
 
 ## Canto 13
 
@@ -301,6 +356,11 @@ Targets:
 
 1. Medium: l. 108. Translation and commentary read *molesta* in opposite ways
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 108, line 92**: in the commentary: line 92 now has the reading of the translation and gives 「苦しむその魂」 beside it, as all four commentaries do. The translation was kept.
+
 ## Canto 14
 
 References:
@@ -323,6 +383,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 5**: 「環」.
+- **line 75**: with 「流れそのもの」 as the subject.
+
 ## Canto 15
 
 References:
@@ -344,6 +410,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 73**: 「飼い葉」, the reading of the other three.
 
 ## Canto 16
 
@@ -433,6 +504,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **l. 131**: 「その岩は荒れて険しく、／山羊にさえ通るのが難しい場所だったからだ。」 (ll. 131–132).
+
 ## Canto 20
 
 References:
@@ -454,6 +530,14 @@ Targets:
 ### Priority
 
 1. High: l. 81. *grama* means “unhealthy” here, not “short of water”
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 81; line 133.
+
+Also changed:
+- l. 128 and line 139 said that the moon “helped” Dante; *non ti nocque* is “did not harm you”, so they now have 「害をなさなかった」 (the point on l. 128 in the Greek memo).
 
 ## Canto 21
 
@@ -522,6 +606,11 @@ Targets:
 
 1. High: l. 42. The mother does not stop even to put on a shift
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 42; l. 114, l. 115; line 34.
+
 ## Canto 24
 
 References:
@@ -543,6 +632,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 125, line 109**: as 「ラバの俺には」.
 
 ## Canto 25
 
@@ -590,6 +684,14 @@ Targets:
 
 1. Medium: ll. 114–115. A corrected line no longer fits the line before it
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 114, l. 115.
+- **l. 57**: as 「かつて怒りに向かったように、罰へと向かっているのだ。」
+- **line 88**: as in the English.
+- **line 18**: applied; the bridge and the fire now stand in brackets after the cardinal's name.
+
 ## Canto 27
 
 References:
@@ -634,6 +736,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 21, l. 53.
+
 ## Canto 29
 
 References:
@@ -655,6 +762,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-26)
+
+Applied:
+- **l. 48**: as 「病という病を」.
 
 ## Canto 30
 
@@ -700,6 +812,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- **line 94**: the figure was replaced by 「フランドルで布を測るのに用いられた長い尺度」.
+
 ## Canto 32
 
 References:
@@ -723,6 +840,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-26)
+
+Applied:
+- As suggested: line 29; line 61.
+
 ## Canto 33
 
 References:
@@ -745,6 +867,11 @@ Targets:
 ### Priority
 
 1. High: ll. 116–117. The oath has become “even if I must”
+
+### Status (2026-12-26)
+
+Applied:
+- As suggested: l. 116, l. 117, line 121; l. 59, l. 60.
 
 ## Canto 34
 
