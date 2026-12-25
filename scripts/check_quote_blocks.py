@@ -34,14 +34,19 @@ from dante_corpus.api import CANTO_SPEC_HELP, check_canto_spec, select_cantos
 CANTICLES = ["inferno", "purgatorio", "paradiso"]
 
 SECTION_RE = re.compile(r"^## (.+)$", re.MULTILINE)
+QUOTE_REF_RE = re.compile(r"^<!-- quote it (\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)(?: verse=\S+)? -->\s*$")
 
 
 def count_quote_blocks(section_body: str) -> int:
-    """Count maximal runs of consecutive lines starting with '>'."""
+    """Count maximal runs of consecutive lines starting with '>' and
+    '<!-- quote it ... -->' reference comments."""
     blocks = 0
     in_block = False
     for line in section_body.splitlines():
-        if line.lstrip().startswith(">"):
+        if QUOTE_REF_RE.match(line):
+            blocks += 1
+            in_block = False
+        elif line.lstrip().startswith(">"):
             if not in_block:
                 blocks += 1
                 in_block = True

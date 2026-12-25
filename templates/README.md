@@ -17,18 +17,19 @@ sibling `astra/{canticle}/NN.md` (commentary) and `astra/{canticle}/NN.txt`
 any other model's output directory (`fable/`, `gemma4-26b/`).
 
 Each `## ` section in a commentary file (other than the closing `## 結び`
-section) ends its heading with the line range it covers, e.g.
-`## 1. 人生の半ばの「暗い森」……（1～3行）`. Across every `astra/*/*.md` file
-these ranges tile the canto's lines with no gaps and no overlap, so
+section) gives the line range it covers either in a comment right below
+the heading (`<!-- lines 1-12 -->`) or at the end of the heading itself
+(e.g. `## 1. 人生の半ばの「暗い森」……（1～3行）`). Across every `astra/*/*.md`
+file these ranges tile the canto's lines with no gaps and no overlap, so
 `build.py` uses them directly as the page's block boundaries — there is no
 separate segmentation data to keep in sync. A canto whose headings don't
 tile cleanly (a future model's output, say) falls back to one unannotated
 block holding the whole text, with a warning at build time, rather than
 mis-attributing commentary to the wrong lines.
 
-Within a section, the commentary quotes the original in one or more
-`> N text` / `> （trans）` runs, each immediately followed by the prose
-discussing it. `build.py` pairs each run with that prose into one unit,
+Within a section, the commentary quotes the original either by line-number
+reference (`<!-- quote it 1-3 -->`) or in one or more `> N text` /
+`> （trans）` runs, each immediately followed by the prose discussing it. `build.py` pairs each run with that prose into one unit,
 spanning from the run's first to last quoted line (so a couple of
 unquoted lines between two quotes in the same run stay inside that unit,
 shown dimmed); any line range the section's commentary never quotes at

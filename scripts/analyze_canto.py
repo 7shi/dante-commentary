@@ -46,10 +46,14 @@ def analyze_canto(canticle: str, canto: int, path: Path) -> None:
         if heading.startswith("## 結び"):
             continue
 
-        # Find Italian quotes: block starting with > containing Italian
+        # Find Italian quotes: either '<!-- quote it ... -->' or '>' block lines
         quoted_nos = []
         for line in lines:
-            if line.startswith("> "):
+            if m_ref := re.match(r"^<!-- quote it (\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)(?: verse=\S+)? -->\s*$", line):
+                for run in m_ref.group(1).split(","):
+                    first, _, last = run.partition("-")
+                    quoted_nos.extend(range(int(first), int(last or first) + 1))
+            elif line.startswith("> "):
                 q_text = line[2:].strip()
                 norm = re.sub(r"[^\w\s]", "", q_text.lower())
                 norm = re.sub(r"\s+", " ", norm).strip()

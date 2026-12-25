@@ -13,17 +13,18 @@ and generates:
 - dist/assets/                static assets (style.css)
 
 Every "## " section in a commentary file (other than the closing "## 結び"
-section) ends its heading with the line range it covers, e.g.
-"## 1. 人生の半ばの「暗い森」……（1～3行）". In every astra/*/*.md file these
+section) gives the line range it covers either in a comment right below the
+heading (`<!-- lines 1-12 -->`) or at the end of the heading itself
+(`## 1. 人生の半ばの「暗い森」……（1～3行）`). In every astra/*/*.md file these
 ranges tile the canto's lines with no gaps and no overlap (verified across
 all 100 cantos), so that's used directly as the section boundaries -- no
 separate segmentation data is needed. A canto whose headings don't tile
 cleanly falls back to a single unannotated block covering the whole text,
 with a warning, rather than mis-attributing commentary to the wrong lines.
 
-Within a section, the commentary quotes the original in one or more
-"> N text" / "> （trans）" runs, each immediately followed by the prose that
-discusses it. build_section_pieces() turns each such run + its prose into
+Within a section, the commentary quotes the original either by line-number
+reference (`<!-- quote it 1-3 -->`) or in one or more `> N text` /
+`> （trans）` runs, each immediately followed by the prose that discusses it. build_section_pieces() turns each such run + its prose into
 one merged bilingual+commentary piece (spanning from the run's first to
 last quoted line, so a small internal gap between two quotes in the same
 run stays inside that piece), and any lines within the section's range
@@ -63,10 +64,22 @@ HEAD_RE = re.compile(
     r"^(?:\d+\.\s*)?(?P<title>.*?)"
     r"(?:（(?P<start>\d+)(?:[～\-](?P<end>\d+))?行）)?\s*$"
 )
+LINES_RE = re.compile(r"^<!-- lines (\d+)(?:-(\d+))? -->\s*$")
 
 TITLE_PREFIX_RE = re.compile(r"^ダンテ『神曲』.+?篇第\d+歌――")
 
 QUOTE_LINE_RE = re.compile(r"^>\s*(\d+)\s")
+QUOTE_REF_RE = re.compile(
+    r"^<!-- quote it (\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)(?: verse=\S+)? -->\s*$"
+)
+
+
+def parse_spec(spec: str) -> list[int]:
+    numbers = []
+    for run in spec.split(","):
+        first, _, last = run.partition("-")
+        numbers.extend(range(int(first), int(last or first) + 1))
+    return numbers
 
 
 @dataclass
@@ -108,9 +121,13 @@ class CantoPage:
 
 
 def strip_quote_blocks(text: str) -> str:
-    """Drop maximal runs of '>' block-quote lines (already shown in the
-    bilingual table above), keeping the surrounding prose intact."""
-    out = [line for line in text.splitlines() if not line.lstrip().startswith(">")]
+    """Drop maximal runs of '>' block-quote lines and '<!-- quote ... -->'
+    references (already shown in the bilingual table above), keeping the
+    surrounding prose intact."""
+    out = [
+        line for line in text.splitlines()
+        if not line.lstrip().startswith(">") and not QUOTE_REF_RE.match(line)
+    ]
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
 
 
@@ -118,9 +135,10 @@ def parse_commentary(text: str) -> tuple[str, str, list[Section], tuple[str, str
     """Return (title, intro_md, sections, conclusion) for one commentary file.
 
     `sections` is every "## " heading in file order except "## 結び...",
-    each carrying the (start, end) line range parsed from its own heading
-    text. `conclusion` is the "## 結び..." section, if present, as
-    (heading, body_md) -- it has no line range of its own.
+    each carrying the (start, end) line range parsed either from a
+    `<!-- lines X-Y -->` comment right below the heading or from the
+    heading suffix `（X～Y行）`. `conclusion` is the "## 結び..." section, if
+    present, as (heading, body_md) -- it has no line range of its own.
     """
     parts = re.split(r"\n(?=## )", text.strip())
     preamble_lines = parts[0].splitlines()
@@ -136,23 +154,36 @@ def parse_commentary(text: str) -> tuple[str, str, list[Section], tuple[str, str
         if heading_text.startswith("結び"):
             conclusion = (heading_text, strip_quote_blocks(body))
             continue
+        first_line, _, rest_body = body.partition("\n")
+        m_lines = LINES_RE.match(first_line)
+        if m_lines:
+            body = rest_body
         m = HEAD_RE.match(heading_text)
-        if not m or not m.group("start"):
+        sec_title = m.group("title").strip() if m else heading_text
+        if m_lines:
+            start = int(m_lines.group(1))
+            end = int(m_lines.group(2) or m_lines.group(1))
+            sections.append(Section(sec_title, start, end, body))
+        elif m and m.group("start"):
+            start = int(m.group("start"))
+            end = int(m.group("end")) if m.group("end") else start
+            sections.append(Section(sec_title, start, end, body))
+        else:
             sections.append(Section(heading_text, 0, 0, body))
-            continue
-        start = int(m.group("start"))
-        end = int(m.group("end")) if m.group("end") else start
-        sections.append(Section(m.group("title").strip(), start, end, body))
     return title, intro_md, sections, conclusion
 
 
 def split_runs(body: str) -> list[tuple[str, list[str]]]:
     """Split a section's raw body into ('quote' | 'prose', lines) chunks,
-    in order, by whether each line starts a '>' block-quote line."""
+    in order, supporting both '>' block-quote runs and '<!-- quote ... -->'
+    comment lines."""
     chunks: list[tuple[str, list[str]]] = []
     for line in body.split("\n"):
+        if QUOTE_REF_RE.match(line):
+            chunks.append(("quote", [line]))
+            continue
         kind = "quote" if line.startswith(">") else "prose"
-        if chunks and chunks[-1][0] == kind:
+        if chunks and chunks[-1][0] == kind and not QUOTE_REF_RE.match(chunks[-1][1][0]):
             chunks[-1][1].append(line)
         else:
             chunks.append((kind, [line]))
@@ -186,7 +217,12 @@ def build_section_pieces(
     raw_groups: list[tuple[list[int], str]] = []
     while i < len(chunks):
         run_lines = chunks[i][1]
-        nums = [int(m.group(1)) for m in (QUOTE_LINE_RE.match(l) for l in run_lines) if m]
+        nums: list[int] = []
+        for l in run_lines:
+            if mq := QUOTE_LINE_RE.match(l):
+                nums.append(int(mq.group(1)))
+            elif mr := QUOTE_REF_RE.match(l):
+                nums.extend(parse_spec(mr.group(1)))
         prose = ""
         i += 1
         if i < len(chunks) and chunks[i][0] == "prose":
