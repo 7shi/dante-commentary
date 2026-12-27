@@ -3,8 +3,8 @@
 Jinja2 templates and static assets used by [build.py](build.py) to generate
 the static site published to GitHub Pages. For the original site-building
 plan and completion record (moved from the repository root), see
-[DONE.md](DONE.md). For the ongoing four-language commentary merge plan,
-see [../PLAN.md](../PLAN.md).
+[DONE.md](DONE.md). For the completed four-language commentary merge,
+review, and cross-canto pass record, see [../PLAN.md](../PLAN.md).
 
 file|description
 ----|----
