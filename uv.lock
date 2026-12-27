@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -313,6 +313,9 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [{ name = "llm7shi", extras = ["statusline"], git = "https://github.com/7shi/llm7shi.git" }]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pytest", specifier = ">=8" }]
 
 [[package]]
 name = "distro"
