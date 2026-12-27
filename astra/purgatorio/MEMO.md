@@ -865,9 +865,9 @@ Targets:
 
 Matters of consistency between cantos. `PLAN.md` leaves the check across cantos until all 100 are merged, so they are only listed here. All are low.
 
-- **Closing quotation mark and full stop in the translation**: 「」。」 in cantos 3 (9 places), 4 (8) and 6 (5); 「。」」 in all the others, as in the *Inferno* outside canto 32.
-- **Sung words and thoughts in the narration of the translation**: 「…」, except 『…』 in 15:38–39 and 15:82. Suggested: 「…」 there too.
-- **Nested quotations in the translation**: 3:37 has 「…」 inside a speech in 「…」 (「そうであるという事実（quia）」). The other cantos have 『…』 inside. *Inferno* 23:103 is the same.
+- **Closing quotation mark and full stop in the translation**: 「」。」 in cantos 3 (9 places), 4 (8) and 6 (5); 「。」」 in all the others, as in the *Inferno* outside canto 32. Resolved 2026-12-27: unified to `。」` (dropping redundant `。` after `！」`/`？」`) in all cantos (both translation and commentary).
+- **Sung words and thoughts in the narration of the translation**: 「…」, except 『…』 in 15:38–39 and 15:82. Suggested: 「…」 there too. Resolved 2026-12-27: changed to `「…」` in 15:38–39 and 15:82.
+- **Nested quotations in the translation**: 3:37 has 「…」 inside a speech in 「…」 (「そうであるという事実（quia）」). The other cantos have 『…』 inside. *Inferno* 23:103 is the same. Resolved 2026-12-27: changed to `『…』` in 3:37 and *Inferno* 23:103.
 - **Ante-Purgatory**: 「前煉獄」, except 「煉獄前域」 in the commentaries of cantos 9 (line 3) and 13 (line 121, fixed 2026-12-27). Suggested: 「前煉獄」.
 - **Charles of Anjou**: 「シャルル・ダンジュー」 in cantos 3 and 20 and in the *Inferno*, 「アンジューのシャルル」 in cantos 7 and 11, 「アンジュー家のシャルル」 in canto 16. Suggested: 「シャルル・ダンジュー」.
 - **Latin**: most of the Latin of the base text is translated in the verse, and some words are kept, not in the same places in the four languages. The Japanese has katakana for *Miserere* (5:24), *Salve, Regina* (7:82), *Te lucis ante* (8:13), *Te Deum laudamus* (9:140), *Vinum non habent* (13:29), *Agnus Dei* (16:19) and *Delectasti* (28:80), and translates *sitiunt* (22:6), *Labia mea* (23:11) and the Beatitudes. Open since the old memo; see the English memo.

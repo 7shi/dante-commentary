@@ -902,6 +902,6 @@ Matters of consistency between cantos. `PLAN.md` leaves the check across cantos 
 - ***contrapasso***: `コントラパッソ` wherever the word occurs in cantos 5–24 and in canto 28, `コントラッパッソ` in cantos 25–27 and 29–34.
 - **Guelphs and Ghibellines**: `教皇派` / `皇帝派` in cantos 6 and 10 (`皇帝派` also in 27), `グエルフィ` / `ギベッリーニ` in cantos 10, 16 and 23, `ゲルフィ` in canto 10, `ゲルフ派` / `ギベリン派` in cantos 28, 32 and 33.
 - **Names**: `アバーティ` (32) and `アッバーティ` (25); `マンフレディ` (33) and `マンフレーディ` (28); Pope Sylvester is `シルウェステル` (19) and `シルウェストロ` (27). The names in the translation were compared with `dante-la-el/translations/ja/en-oelsner/PROPER_NAMES.tsv`, and none that is in the table differs from it.
-- **Closing quotation mark and full stop in the translation**: `」。` in canto 32 only (12 places), `。」` in the other 33 cantos.
+- **Closing quotation mark and full stop in the translation**: `」。` in canto 32 only (12 places), `。」` in the other 33 cantos. Resolved 2026-12-27: unified to `。」` (dropping redundant `。` after `？」`/`！」`) in all cantos (both translation and commentary); nested `「喜びの兄弟会」` in 23:103 changed to `『喜びの兄弟会』`.
 - **Address and first person in the translation**: *Maestro* is `師よ`, but `先生` in cantos 5, 6, 20, 21, 23, 31 and 33. The first person plural is `私たち`, but `われわれ` in cantos 8, 21, 26, 31 and others.
 - **Leprosy**: `らい病` (27) and `癩` (29).
