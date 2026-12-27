@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ canticle_label }} — 神曲 対訳注釈</title>
     <link rel="stylesheet" href="{{ base }}assets/style.css">
+    {% for tab in lang_tabs %}
+    <link rel="alternate" hreflang="{{ tab.lang }}" href="{{ tab.href }}">
+    {% endfor %}
 </head>
 <body>
     <div class="layout">
@@ -13,6 +16,7 @@
             <div class="container">
                 <header class="page-header">
                     <h1>{{ canticle_label }}</h1>
+                    {% include "_lang_tabs.html" %}
                 </header>
 
                 <ul class="canto-list">

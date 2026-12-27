@@ -11,6 +11,7 @@ file|description
 [canto.html](canto.html) | per-canto page: the canto's full Italian/Japanese text, side by side line by line, grouped under the commentary's section headings — each section holds one or more units: an annotated unit merges a quoted line range with the commentary prose that follows it into one block, a plain unit (no quote in that section covers those lines) shows the lines alone, dimmed
 [part_index.html](part_index.html) | per-canticle index page (`{canticle}/index.html`): links to every canto, with its commentary's title
 [index.html](index.html) | landing page (with the note on LLM generation and post-review against printed commentaries, the links to the three canticles, and a link to the sister site [dante-la-el](https://7shi.github.io/dante-la-el/index-ja.html))
+[_lang_tabs.html](_lang_tabs.html) | the language tabs of every page (English, Modern Greek, Esperanto, Japanese): the other three (marked ↗, being on another site) link to the same page in the appendix of dante-la-el (`LA_EL_COMMENTARY_URL` in build.py), whose tabs link back here; the paths of the cantos are the same on both sites, and a canto page carries the line of its URL over (`#L12` here, `#v12` there)
 [_sidebar.html](_sidebar.html) | shared sidebar/navigation include
 [static/](static/) | CSS copied as-is into `dist/`
 

@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>神曲 対訳注釈 — La Divina Commedia</title>
     <link rel="stylesheet" href="assets/style.css">
+    {% for tab in lang_tabs %}
+    <link rel="alternate" hreflang="{{ tab.lang }}" href="{{ tab.href }}">
+    {% endfor %}
 </head>
 <body class="index-page">
     <div class="layout">
@@ -13,15 +16,16 @@
             <div class="container">
                 <header class="index-header">
                     <h1>神曲 対訳注釈</h1>
-                    <p class="subtitle">ダンテ『神曲』の原文全行に、注釈を埋め込んだ対訳。</p>
-                    <a href="{{ repo_url }}" class="repo-link" target="_blank" rel="noopener">📦 Repository</a>
+                    <p class="subtitle">ダンテ『神曲』の原文全行に、注釈を埋め込んだ対訳。 <a href="{{ repo_url }}" class="repo-link" target="_blank" rel="noopener">📦 Repository</a><br>
+                    英語・現代ギリシア語・エスペラント版は、関連プロジェクト <a href="https://7shi.github.io/dante-la-el/index-ja.html" target="_blank" rel="noopener">dante-la-el</a> にリンクしています。</p>
+                    {% include "_lang_tabs.html" %}
                 </header>
 
                 <p class="lead">
                     イタリア語原文は <a href="{{ corpus_url }}" target="_blank" rel="noopener">dante-corpus</a> 由来のパブリックドメインです。本サイトの日本語訳および解説も <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" target="_blank" rel="noopener">CC0 1.0</a>（パブリックドメイン提供）のもとで公開しています。
                 </p>
                 <p class="lead">
-                    本サイトの日本語訳と解説は {{ model_name }} により生成した後、Gemini 4 Neon と Claude Opus 5.6 を用いて姉妹プロジェクト <a href="https://7shi.github.io/dante-la-el/index-ja.html" target="_blank" rel="noopener">dante-la-el</a> の公刊注釈書（Carlyle および Temple Classics 版）および英語・現代ギリシア語・エスペラント版解説を参照して内容を統合し、解説と訳文の補正・全篇横断点検を行ったものです。専門の翻訳者や研究者による校閲は受けておらず、誤りや誤訳が含まれている可能性があるため、参考用としてご利用ください。
+                    本サイトの日本語訳と解説は {{ model_name }} により生成した後、Gemini 4 Neon と Claude Opus 5.6 を用いて関連プロジェクトの公刊注釈書および付録（解説）を参照して内容を統合し、解説と訳文の補正・全篇横断点検を行ったものです。専門の翻訳者や研究者による校閲は受けておらず、誤りや誤訳が含まれている可能性があるため、参考用としてご利用ください。
                 </p>
 
                 <section>
@@ -49,7 +53,7 @@
                 <section>
                     <h2>関連プロジェクト</h2>
                     <p>
-                        英語（Carlyle・Temple Classics）・古代ギリシア語（Musurus）・ラテン語（Serravalle）による『神曲』の古典訳・注釈書の翻刻と翻訳・文法解説、および本サイトと同じ対訳注釈形式による英語・現代ギリシア語・エスペラントの解説（付録）は、姉妹プロジェクト<a href="https://7shi.github.io/dante-la-el/index-ja.html" target="_blank" rel="noopener">「英語・ギリシア語・ラテン語のダンテ」（dante-la-el）</a>で公開しています。
+                        本サイトと同じ対訳注釈形式による注釈の他、英語（Carlyle・Temple Classics）・古代ギリシア語（Musurus）・ラテン語（Serravalle）による『神曲』の古典訳・注釈書の翻刻と翻訳・文法解説を掲載しています。
                     </p>
                 </section>
             </div>

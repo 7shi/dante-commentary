@@ -54,6 +54,12 @@ MODEL_NAME = "GPT-6 Astra"
 REPO_URL = "https://github.com/7shi/dante-commentary"
 CORPUS_URL = "https://github.com/7shi/dante-corpus"
 
+# The commentaries in the other languages, in the same format: the appendix of
+# dante-la-el, whose tabs link back here. The paths of the cantos
+# ({canticle}/NN.html) are the same on both sites.
+LA_EL_COMMENTARY_URL = "https://7shi.github.io/dante-la-el/commentary/"
+LANGUAGES = [("en", "English"), ("el", "Νέα ελληνικά"), ("eo", "Esperanto")]
+
 CANTICLES = [
     {"key": "inferno", "label": "地獄篇"},
     {"key": "purgatorio", "label": "煉獄篇"},
@@ -355,6 +361,14 @@ def build_canto(canticle: str, number: int) -> CantoPage:
     )
 
 
+def lang_tabs(path: str) -> list[dict]:
+    """The same page in the other languages, for the tabs."""
+    return [
+        {"lang": lang, "name": name, "href": f"{LA_EL_COMMENTARY_URL}{lang}/{path}"}
+        for lang, name in LANGUAGES
+    ]
+
+
 def canto_href(canticle: str, number: int) -> str:
     return f"{canticle}/{number:02d}.html"
 
@@ -424,6 +438,7 @@ def build_canto_pages(env: Environment, all_cantos: dict[str, list[CantoPage]], 
                 canticle_key=key,
                 canticle_label=part_cfg["label"],
                 canto=canto_page,
+                lang_tabs=lang_tabs(canto_href(key, canto_page.number)),
                 prev_href=prev_href,
                 prev_label=prev_label,
                 next_href=next_href,
@@ -456,6 +471,7 @@ def build_part_index_pages(env: Environment, all_cantos: dict[str, list[CantoPag
             canticle_key=key,
             canticle_label=part_cfg["label"],
             cantos=cantos_summary,
+            lang_tabs=lang_tabs(f"index.html#{key}"),
             base="../",
             sidebar_parts=sidebar_parts,
             current_part=key,
@@ -472,6 +488,7 @@ def build_index(env: Environment, sidebar_parts: list[dict]) -> None:
         base="",
         sidebar_parts=sidebar_parts,
         parts=CANTICLES,
+        lang_tabs=lang_tabs("index.html"),
         model_name=MODEL_NAME,
         repo_url=REPO_URL,
         corpus_url=CORPUS_URL,

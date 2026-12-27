@@ -1,0 +1,6 @@
+<nav class="lang-tabs" aria-label="言語">
+    {% for tab in lang_tabs %}
+    <a href="{{ tab.href }}" hreflang="{{ tab.lang }}" lang="{{ tab.lang }}">{{ tab.name }}</a>
+    {% endfor %}
+    <span aria-current="page">日本語</span>
+</nav>

@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ canticle_label }} 第{{ canto.number }}歌 — 神曲 対訳注釈</title>
     <link rel="stylesheet" href="{{ base }}assets/style.css">
+    {% for tab in lang_tabs %}
+    <link rel="alternate" hreflang="{{ tab.lang }}" href="{{ tab.href }}">
+    {% endfor %}
 </head>
 <body>
     <div class="layout">
@@ -14,6 +17,7 @@
                 <header class="page-header">
                     <h1>{{ canticle_label }} 第{{ canto.number }}歌</h1>
                     {% if canto.title %}<p class="canto-subtitle">{{ canto.title }}</p>{% endif %}
+                    {% include "_lang_tabs.html" %}
                 </header>
 
                 {% if canto.intro_html %}
@@ -67,5 +71,16 @@
             </div>
         </main>
     </div>
+    <script>
+    // URL の行（#L5、節の #s4 はその先頭行）を他の言語のページへ引き継ぐ（dante-la-el では #v5）
+    function carryLine() {
+        var m = /^#[Ls](\d+)$/.exec(location.hash);
+        document.querySelectorAll(".lang-tabs a").forEach(function (a) {
+            a.hash = m ? "v" + m[1] : "";
+        });
+    }
+    carryLine();
+    addEventListener("hashchange", carryLine);
+    </script>
 </body>
 </html>
