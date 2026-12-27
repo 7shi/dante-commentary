@@ -5,7 +5,7 @@
 **[公開ページ](https://7shi.github.io/dante-commentary/)** — 原文と日本語訳を1行ずつ並べた対訳形式で、該当する行範囲に解説を組み込んで掲載しています。三篇（地獄篇・煉獄篇・天国篇）ごとに、全カントへのリンクを備えた索引ページも用意しています。
 
 > [!NOTE]
-> 本リポジトリの解説記事・翻訳はすべて機械生成（LLM）によるものです。公開サイトで使用している `astra/` の解説記事は、生成後にさらに LLM を用いて公刊注釈書（Carlyle および Temple Classics 版）と照合のうえ補正していますが（詳細は [astra/README.md](astra/README.md) および各篇の `MEMO.md` を参照。訳文は未修正）、専門の翻訳者や研究者による校閲は受けていません。誤りや誤訳が含まれている可能性があるため、参考用としてご利用ください。
+> 本リポジトリの解説記事・翻訳はすべて機械生成（LLM）によるものです。公開サイトで使用している `astra/` は、GPT-6 Astra による生成後に Gemini 4 Neon と Claude Opus 5.6 を用いて姉妹リポジトリ [dante-la-el](https://github.com/7shi/dante-la-el) の公刊注釈書（Carlyle および Temple Classics 版）および英語・現代ギリシア語・エスペラント版解説を参照して内容を統合し、解説と訳文を補正・横断点検しています（詳細は [astra/README.md](astra/README.md) および各篇の `MEMO.md` を参照）。専門の翻訳者や研究者による校閲は受けていません。誤りや誤訳が含まれている可能性があるため、参考用としてご利用ください。
 
 原典テキストは [dante-corpus](https://github.com/7shi/dante-corpus) 経由で取得し、LLMへのリクエストには[llm7shi](https://github.com/7shi/llm7shi) を使用します。
 
@@ -15,7 +15,7 @@
 
 - [dante-corpus](https://github.com/7shi/dante-corpus) — 共通のコーパスライブラリおよび軽量CLI。正規化されたイタリア語原文、形態素トークン、引用範囲ツリーを `dante_corpus` API を通じて問い合わせ可能なデータベースとして提供します。**【必須】** 本プロジェクトは editable path dependency として各カントのテキストをここから読み込みます。
 - [dante-gemini-25](https://github.com/7shi/dante-gemini-25) — Gemini 2.5 Pro による『神曲』全篇の英訳・和訳プロジェクト。翻訳をセグメント単位で行うための場面境界データを持っています。本プロジェクトにはそのデータが `segments/` としてすでに取り込まれているため、**実行時には不要**です（詳細は[セグメント分割](#セグメント分割)を参照）。
-- [dante-la-el](https://github.com/7shi/dante-la-el)（[公開サイト](https://7shi.github.io/dante-la-el/index-ja.html)）— 『神曲』の英語（Carlyle・Temple Classics）・古代ギリシア語（Musurus）・ラテン語（Serravalle）の古典訳および注釈書をテキスト化し、翻訳と文法解説を添えた姉妹プロジェクト。本リポジトリのスクリプトとデザインを流用した英語・現代ギリシア語・エスペラントによる同じ形式の解説が付録として公開されており、`astra/` の解説補正にも同リポジトリの公刊注釈テキストを参照しています（**実行時には不要**）。
+- [dante-la-el](https://github.com/7shi/dante-la-el)（[公開サイト](https://7shi.github.io/dante-la-el/index-ja.html)）— 『神曲』の英語（Carlyle・Temple Classics）・古代ギリシア語（Musurus）・ラテン語（Serravalle）の古典訳および注釈書をテキスト化し、翻訳と文法解説を添えた姉妹プロジェクト。本リポジトリのスクリプトとデザインを流用した英語・現代ギリシア語・エスペラントによる同じ形式の解説が付録として公開されており、`astra/` の解説統合・補正にも同リポジトリの公刊注釈テキストおよび3言語版解説を参照しています（**実行時には不要**）。
 
 ### 準備
 
@@ -44,7 +44,7 @@ your-workspace/
 - `segments/` — 各カントを場面の切れ目で分割した境界データ（`fix_brackets.py` で使用。`inferno.jsonl`、`purgatorio.jsonl`、`paradiso.jsonl`）
 - `fable/`、`astra/`、`gemma4-26b/` — モデル別のサンプル出力（サイトは `astra/` を使用）
 
-解説記事と翻訳テキスト・原文コーパスのアライメント点検・修正手順は [ALIGNMENT.md](ALIGNMENT.md) を参照してください。また、`astra/` については公刊注釈書との照合による解説の点検・補正も実施済みであり（[astra/README.md](astra/README.md) 参照）、現在は `dante-la-el` との4言語版解説統合を進めています（[PLAN.md](PLAN.md) 参照）。
+解説記事と翻訳テキスト・原文コーパスのアライメント点検・修正手順は [ALIGNMENT.md](ALIGNMENT.md) を参照してください。また、`astra/` については公刊注釈書との照合、および Gemini 4 Neon と Claude Opus 5.6 による `dante-la-el` を参照した4言語版解説の統合・訳文補正・全篇横断点検を完了しています（[astra/README.md](astra/README.md)・[PLAN.md](PLAN.md) 参照）。
 
 ## スクリプト一覧
 
