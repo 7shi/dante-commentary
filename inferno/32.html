@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>地獄篇 第32歌 — 神曲 対訳注釈</title>
     <link rel="stylesheet" href="../assets/style.css">
+    
+    <link rel="alternate" hreflang="en" href="https://7shi.github.io/dante-la-el/commentary/en/inferno/32.html">
+    
+    <link rel="alternate" hreflang="el" href="https://7shi.github.io/dante-la-el/commentary/el/inferno/32.html">
+    
+    <link rel="alternate" hreflang="eo" href="https://7shi.github.io/dante-la-el/commentary/eo/inferno/32.html">
+    
 </head>
 <body>
     <div class="layout">
@@ -245,6 +252,16 @@
                 <header class="page-header">
                     <h1>地獄篇 第32歌</h1>
                     <p class="canto-subtitle">凍てついた裏切りの中心</p>
+                    <nav class="lang-tabs" aria-label="言語">
+    
+    <a href="https://7shi.github.io/dante-la-el/commentary/en/inferno/32.html" hreflang="en" lang="en">English</a>
+    
+    <a href="https://7shi.github.io/dante-la-el/commentary/el/inferno/32.html" hreflang="el" lang="el">Νέα ελληνικά</a>
+    
+    <a href="https://7shi.github.io/dante-la-el/commentary/eo/inferno/32.html" hreflang="eo" lang="eo">Esperanto</a>
+    
+    <span aria-current="page">日本語</span>
+</nav>
                 </header>
 
                 
@@ -1398,5 +1415,16 @@
             </div>
         </main>
     </div>
+    <script>
+    // URL の行（#L5、節の #s4 はその先頭行）を他の言語のページへ引き継ぐ（dante-la-el では #v5）
+    function carryLine() {
+        var m = /^#[Ls](\d+)$/.exec(location.hash);
+        document.querySelectorAll(".lang-tabs a").forEach(function (a) {
+            a.hash = m ? "v" + m[1] : "";
+        });
+    }
+    carryLine();
+    addEventListener("hashchange", carryLine);
+    </script>
 </body>
 </html>
