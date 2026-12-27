@@ -1,12 +1,14 @@
 # Review Memo
 
-Review notes on the AI-generated Japanese translation (`astra/purgatorio/*.txt`) and commentary (`astra/purgatorio/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 6419d0e, `dante-commentary` 344c1ca). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Okey's translation and Oelsner's notes (Temple Classics), which are in `dante-la-el` (`texts/en-purgatorio/`). This memo replaces the one written before the merge. Nothing has been fixed by these notes yet: the findings describe the present text.
+Review notes on the AI-generated Japanese translation (`astra/purgatorio/*.txt`) and commentary (`astra/purgatorio/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 6419d0e, `dante-commentary` 344c1ca). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Okey's translation and Oelsner's notes (Temple Classics), which are in `dante-la-el` (`texts/en-purgatorio/`). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-27: each canto with findings ends with a status of what was applied and what was not. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, `dante-la-el/commentary/en/purgatorio/MEMO.md`; “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
 This memo has 45 points: 2 high (the meaning is wrong or reversed), 7 medium (likely to mislead, or the translation and the commentary contradict each other), and 36 low (wording, spelling, punctuation, or a choice between possible readings). “l.” is a line of the poem; “line” is a line of the commentary file. Present wording is in `code` type. The cross-canto points at the end are not counted. A few points still open in the old memo are carried over and marked so; its other open points are resolved by the merge or are accepted choices.
 
-Not verified: The translation of all cantos was read twice, line by line, against the base text; the commentary was read twice in full only for cantos 1–6, and once for cantos 7–33. Dante's *Convivio* was not opened (see canto 16).
+The fixes are complete: 41 of the 45 points are settled, and 4 are left as they are on purpose, with the reason in the status of the canto (canto 15, l. 59; canto 22, l. 6; canto 26, l. 120; canto 30, l. 115). The points across cantos at the end stay open until the check across all 100 cantos.
+
+Not verified: The translation of all cantos was read twice, line by line, against the base text; the commentary was read twice in full only for cantos 1–6, and once for cantos 7–33. Dante's *Convivio* itself was not opened (see canto 16).
 
 Note: the reference edition is 100+ years old, so scholarly consensus may have shifted. A difference from it is not necessarily an error.
 
@@ -32,6 +34,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 92 and line 101.
+- **line 58**: as 「荷車の星（*Carro*、北斗七星）」.
 
 ## Canto 2
 
@@ -76,6 +84,12 @@ Targets:
 
 1. Medium: l. 40. The wrong people desire in vain
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 16, line 25.
+- **l. 40**: as 「そしておまえたちは、むなしく願い求める者たちを見てきた、／すべてが見えるものなら、望みを満たされていたはずの者たちを。」 (ll. 40–41); l. 42 stays as it was.
+
 ## Canto 4
 
 References:
@@ -97,6 +111,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 105, l. 111, line 105.
 
 ## Canto 5
 
@@ -140,6 +159,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 66.
+- **l. 15**: as 「追撃のさなかを駆けていて溺れた」. The four translations now have the same wording, which leaves open, as the Italian does, who was chasing whom; the commentary gives both accounts.
+
 ## Canto 7
 
 References:
@@ -164,6 +189,16 @@ Targets:
 
 1. Medium: l. 102. “Fed” has become “devoured”
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 102, line 20, line 129.
+- **line 18**: only the words 「目下の者がすがる」 are quoted now, and the knees are given as the usual explanation, as in the other languages.
+- **line 127**: as 「王冠や血統が道徳的な善さも、慈悲を必要としない特権ももたらさない」.
+
+Also changed:
+- line 83 has 「色欲と怠惰に養われる」, as in l. 102.
+
 ## Canto 8
 
 References:
@@ -185,6 +220,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 45.
+
 ## Canto 9
 
 References:
@@ -205,6 +245,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- **line 18**: as 「五人――自身とウェルギリウス、…――が座っていた谷間の草の上に」.
 
 ## Canto 10
 
@@ -295,6 +340,11 @@ Targets:
 2. Medium: l. 68. The souls seem to be the ones who speak
 3. Medium: `13.md` line 121. The wrong place, and a debt that is waited for
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 143–144 (「あちらの世」, as in canto 11, l. 126), l. 68, line 121 (both points), line 147.
+
 ## Canto 14
 
 References:
@@ -317,6 +367,13 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 131 (with 「英雄」 kept).
+- **l. 71**: as 「語る者の方を向いて聞きながら」, which names whom the soul faces.
+- **line 38**: as 「現ペロロ岬」; “Capo Peloro” in all four languages, which is close to the *Peloro* of the text.
+
 ## Canto 15
 
 References:
@@ -337,6 +394,14 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Not applied:
+- **l. 59**: the verse. The four translations have the same accepted reading, which the merge chose, and the commentary gives the other one.
+
+Also changed:
+- line 66 no longer says that this reading is the literal one; it says that the other, with *fosse* as an old first person, is the more usual.
 
 ## Canto 16
 
@@ -359,6 +424,11 @@ Targets:
 
 1. Medium: `16.md` line 132. *Convivio* does not praise his generosity
 
+### Status (2026-12-27)
+
+Applied:
+- **line 132**: with the clause that Dante names him there where he distinguishes true nobility from mere renown. The passage (*Convivio* IV.xvi.6) was checked in Toynbee's dictionary (Princeton Dante Project).
+
 ## Canto 17
 
 References:
@@ -379,6 +449,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 25, lines 105, 110 and 137.
 
 ## Canto 18
 
@@ -402,6 +477,12 @@ Targets:
 
 1. Medium: ll. 17, 22, 23, 27, 34, 58, 62, 71 and 72. Virgil calls Dante 「君」 in this canto only
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 17, 22, 23, 27, 34, 58, 62, 71 and 72. 「君たち」 in l. 108 is said to the crowd and stays.
+- **l. 83**: as 「マントヴァのどの村にもまして」; “village” in the four translations.
+
 ## Canto 19
 
 References:
@@ -424,6 +505,12 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 34, line 90.
+- **ll. 10–11**: as 「太陽が力づけるように、／夜に重くこわばった、冷えた手足を、」.
+
 ## Canto 20
 
 References:
@@ -445,6 +532,11 @@ Targets:
 
 1. High: l. 39. Dante's life on earth has become the life after death
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 39.
+
 ## Canto 21
 
 References:
@@ -465,6 +557,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 56–57.
 
 ## Canto 22
 
@@ -488,6 +585,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **ll. 27–54**: the polite form in the whole speech (ll. 27, 29, 31, 32, 34–36, 42–44, 46, 48, 49, 51 and 54).
+
+Not applied:
+- **l. 6**: whether to keep the Latin words of the text is one decision for the canticle; left for the pass across cantos (see the point on Latin at the end).
+
 ## Canto 23
 
 References:
@@ -509,6 +614,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **ll. 119–120**: as 「私の先を行くこの方だ。一昨日、まん丸な姿を／君たちに見せた時のことだ、あの者の妹が。」
+
 ## Canto 24
 
 References:
@@ -529,6 +639,14 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 8, 10, 11, 75, 89, 91 and 93.
+
+Also changed:
+- ll. 78 and 81, also said by Dante to Forese, are in the plain form too.
 
 ## Canto 25
 
@@ -573,6 +691,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **l. 126**: no change in Japanese. The Esperanto was brought to the reading of the other three, the poets who surpassed Guittone.
+
+Not applied:
+- **l. 120, line 135**: 「リモージュ」 is the form of the table of proper names, which `PLAN.md` tells to follow.
+
 ## Canto 27
 
 References:
@@ -593,6 +719,11 @@ Targets:
 ### Priority
 
 1. Medium: l. 106. Rachel wants to see her own eyes
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 106.
 
 ## Canto 28
 
@@ -657,6 +788,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Not applied:
+- **l. 115**: the four translations agree with the commentary, which takes *vita nova* as the youthful life and points to the title of the book.
+
 ## Canto 31
 
 References:
@@ -699,6 +835,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- **lines 131, 148**: line 131 now speaks of “such feathers” and not of the gift, so that it agrees with line 148, which stays as it was.
+
 ## Canto 33
 
 References:
@@ -727,7 +868,7 @@ Matters of consistency between cantos. `PLAN.md` leaves the check across cantos 
 - **Closing quotation mark and full stop in the translation**: 「」。」 in cantos 3 (9 places), 4 (8) and 6 (5); 「。」」 in all the others, as in the *Inferno* outside canto 32.
 - **Sung words and thoughts in the narration of the translation**: 「…」, except 『…』 in 15:38–39 and 15:82. Suggested: 「…」 there too.
 - **Nested quotations in the translation**: 3:37 has 「…」 inside a speech in 「…」 (「そうであるという事実（quia）」). The other cantos have 『…』 inside. *Inferno* 23:103 is the same.
-- **Ante-Purgatory**: 「前煉獄」, except 「煉獄前域」 in the commentaries of cantos 9 (line 3) and 13 (line 121). Suggested: 「前煉獄」.
+- **Ante-Purgatory**: 「前煉獄」, except 「煉獄前域」 in the commentaries of cantos 9 (line 3) and 13 (line 121, fixed 2026-12-27). Suggested: 「前煉獄」.
 - **Charles of Anjou**: 「シャルル・ダンジュー」 in cantos 3 and 20 and in the *Inferno*, 「アンジューのシャルル」 in cantos 7 and 11, 「アンジュー家のシャルル」 in canto 16. Suggested: 「シャルル・ダンジュー」.
 - **Latin**: most of the Latin of the base text is translated in the verse, and some words are kept, not in the same places in the four languages. The Japanese has katakana for *Miserere* (5:24), *Salve, Regina* (7:82), *Te lucis ante* (8:13), *Te Deum laudamus* (9:140), *Vinum non habent* (13:29), *Agnus Dei* (16:19) and *Delectasti* (28:80), and translates *sitiunt* (22:6), *Labia mea* (23:11) and the Beatitudes. Open since the old memo; see the English memo.
 - **Pope Boniface VIII**: 「ボニファティウス8世」 in canto 2 and in the *Inferno*, 「ボニファーチョ8世」 in the commentaries of cantos 8, 20 and 32. 「ボニファーチョ」 in canto 24 is another man, the archbishop of Ravenna, so the first form for the pope would also keep the two apart.
