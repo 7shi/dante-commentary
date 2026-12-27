@@ -1,10 +1,12 @@
 # Review Memo
 
-Review notes on the AI-generated Japanese translation (`astra/paradiso/*.txt`) and commentary (`astra/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics), which are in `dante-la-el` (`texts/en-paradiso/`). This memo replaces the one written before the merge. Nothing has been fixed by these notes yet: the findings describe the present text.
+Review notes on the AI-generated Japanese translation (`astra/paradiso/*.txt`) and commentary (`astra/paradiso/*.md`) of all 33 cantos, made on 2026-12-27 after the four commentaries (English, Greek, Esperanto and Japanese) were merged into the same content and the translations aligned with them (`dante-la-el` 66ca1a22, `dante-commentary` acfa18f). The two were read against each other, against the other three languages, against the base text, and, where a line was in doubt, against Wicksteed's translation and the notes of Wicksteed and Oelsner (Temple Classics), which are in `dante-la-el` (`texts/en-paradiso/`). This memo replaces the one written before the merge. The translation and the commentary were fixed by these notes on 2026-12-27: each canto with findings ends with a status of what was applied. The findings describe the text before the fixes.
 
 Points shared with the English are written fully in the English memo, `dante-la-el/commentary/en/paradiso/MEMO.md`; “See the English memo” below refers to the same canto there. Each point still gives the file, the line, the present wording and a suggestion here.
 
 This memo has 33 points: 6 medium (likely to mislead, or the translation and the commentary contradict each other), and 27 low (wording, spelling, punctuation, or a choice between possible readings). None is high (the meaning is wrong or reversed). “l.” is a line of the poem; “line” is a line of the commentary file. Present wording is in `code` type, with “/” for a line break. A point that runs through several cantos is written once, in the first of them or in the one where it stands most often, with all its places. The cross-canto points at the end are not counted. Of the points still open in the old memo none is carried over: they are resolved by the merge or are accepted choices.
+
+The fixes are complete: all 33 points are applied, some of them in another wording than the suggested one, as the status of the canto says. The points across cantos at the end stay open until the check across all 100 cantos.
 
 Not verified: The translation of all cantos was read twice, line by line, against the base text; the commentary was read once in full. Works that the commentaries cite but `dante-la-el` does not contain (the Vulgate, Dante's *Convivio*) were not opened.
 
@@ -54,6 +56,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 36.
+
 ## Canto 3
 
 References:
@@ -74,6 +81,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 14–15.
 
 ## Canto 4
 
@@ -117,6 +129,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 119–120 (「お前」, plain forms), lines 147 and 156.
+
 ## Canto 6
 
 References:
@@ -139,6 +156,14 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 59 (「ソーヌ川」), l. 94 and line 122 (「ランゴバルドの牙」).
+
+Not changed:
+- the name table of `dante-la-el` (`translations/ja/en-paradiso/PROPER_NAMES.tsv`) keeps 「アラル川」 for `Arar` and 「ロンバルディア」 for `Lombard`. It goes with the Japanese translation of the Temple Classics edition in the same folder, and the names here need not follow it.
+
 ## Canto 7
 
 References:
@@ -160,6 +185,12 @@ Targets:
 ### Priority
 
 1. l. 27 (medium): the level of speech changes in the middle of Beatrice's speech.
+
+### Status (2026-12-27)
+
+Applied:
+- **l. 27 and after**: 「です・ます」 from l. 25 to l. 148; also 「しかし」 for 「だが」 at the head of a sentence (ll. 22, 37, 43, 52 and 106), which goes with it. Dante's words quoted in the speech stay as they were.
+- **l. 37**: as 「しかし、ただ自らのせいで、追放されたのです、」.
 
 ## Canto 8
 
@@ -203,6 +234,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 73 and 75.
+
 ## Canto 10
 
 References:
@@ -224,6 +260,14 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 85, 86, 88, 89, 91, 93 and 123 (「あなた」), l. 107, line 142.
+
+Also changed:
+- l. 133 has 「あなた」 too, which the point did not name. The 「君」 of ll. 22 and 25 is said to the reader and stays.
 
 ## Canto 11
 
@@ -247,6 +291,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 119. L. 21 stays, since 「あなた」 is the word chosen (canto 10).
+
 ## Canto 12
 
 References:
@@ -269,6 +318,14 @@ Targets:
 
 1. l. 52 (medium): the name of another town.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 52 and lines 46 and 51 (「カラローガ」), ll. 63, 70, 85 and 105, with ll. 95, 96 and 101.
+
+Also changed:
+- ll. 34, 41, 43 and 55 have the polite form too, so that the whole speech has it. The name table keeps 「カラオラ」 for `Calahorra` (see canto 6).
+
 ## Canto 13
 
 References:
@@ -289,6 +346,10 @@ Targets:
 ### Priority
 
 - Nothing to do beyond the point named above.
+
+### Status (2026-12-27)
+
+L. 37 stays, since 「あなた」 is the word chosen (canto 10).
 
 ## Canto 14
 
@@ -332,6 +393,12 @@ Targets:
 
 1. l. 3 (medium): the simile is turned into a contrast.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 61.
+- **l. 3**: as 「善意に満ちた意志が―― / 邪な意志には欲望が溶け入るように―― / あの甘美な竪琴を沈黙させ、」 (ll. 2–4), since 「…ように、あの甘美な竪琴を沈黙させ」 would tie the simile to the silence.
+
 ## Canto 16
 
 References:
@@ -353,6 +420,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 23 and 24.
+
 ## Canto 17
 
 References:
@@ -373,6 +445,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 38, 39, 40 and 42.
 
 ## Canto 18
 
@@ -415,6 +492,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 115.
 
 ## Canto 20
 
@@ -479,6 +561,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: l. 18, line 1 (「寓意」, in all the places named).
+
 ## Canto 23
 
 References:
@@ -500,6 +587,11 @@ Targets:
 
 - Nothing to do beyond the point named above.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 1 (canto 22).
+
 ## Canto 24
 
 References:
@@ -520,6 +612,11 @@ Targets:
 ### Priority
 
 - Nothing to do beyond the point named above.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 1 (canto 22).
 
 ## Canto 25
 
@@ -544,6 +641,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 85–86, lines 33 and 169, line 67 (canto 22).
+
 ## Canto 26
 
 References:
@@ -564,6 +666,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 17, 34, 40, 41, 43, 44, 63 and 65 (「です・ます」 in all of Dante's answers to John).
 
 ## Canto 27
 
@@ -586,6 +693,11 @@ Targets:
 
 1. l. 108 (medium): Beatrice speaks in another tone and with another “you”.
 
+### Status (2026-12-27)
+
+Applied:
+- **l. 108 and after**: 「です・ます」 in ll. 106–148, 「あなた」 in ll. 120 and 139, and 「しかし」 for 「だが」 in l. 142. Ll. 121–123, the cry to greed, keep 「お前」 and the plain form.
+
 ## Canto 28
 
 References:
@@ -606,6 +718,12 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 1 (canto 22).
+- **ll. 40, 61 and 86**: as 「わが淑女」, the most frequent form in the canticle.
 
 ## Canto 29
 
@@ -629,6 +747,12 @@ Targets:
 
 1. l. 10 (medium): Beatrice speaks in another tone and with another “you”.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 183, lines 54 and 92 (canto 22).
+- **l. 10 and after**: 「です・ます」 with 「あなた」 and 「あなたがた」 in ll. 10–145, and 「しかし」 for 「だが」 at the head of a sentence (ll. 40, 70, 84, 100, 108, 118 and 127).
+
 ## Canto 30
 
 References:
@@ -650,6 +774,11 @@ Targets:
 ### Priority
 
 - Low-priority points only.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 171, line 1 (canto 22).
 
 ## Canto 31
 
@@ -673,6 +802,11 @@ Targets:
 
 - Low-priority points only.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: ll. 81 and 85, line 51, line 1 (canto 22).
+
 ## Canto 32
 
 References:
@@ -694,6 +828,12 @@ Targets:
 
 1. l. 84 (medium): Limbo has the word for the earth.
 
+### Status (2026-12-27)
+
+Applied:
+- As suggested: line 1 (canto 22).
+- **l. 84, line 103**: as 「そのような無垢は、あの下のリンボに留め置かれた。」 and 「「あの下のリンボ」（*là giù*）とは辺獄を指し」.
+
 ## Canto 33
 
 References:
@@ -714,6 +854,11 @@ Targets:
 ### Priority
 
 - Nothing to do beyond the point named above.
+
+### Status (2026-12-27)
+
+Applied:
+- As suggested: lines 1 and 7 (canto 22).
 
 ## Cross-canto points
 
