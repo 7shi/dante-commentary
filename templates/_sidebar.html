@@ -6,7 +6,7 @@
         <h2>
             <a href="{{ base }}{{ part.href }}" class="part-link{% if current_part is defined and current_part == part.key %} active{% endif %}">{{ part.label }}</a>
         </h2>
-        <ul class="link-row canto-row">
+        <ul class="canto-row">
             {% for c in part.cantos %}
             <li><a href="{{ base }}{{ c.href }}"{% if current_part is defined and current_part == part.key and current_canto is defined and current_canto == c.number %} class="active"{% endif %}>{{ c.number }}</a></li>
             {% endfor %}
