@@ -14,7 +14,7 @@
 本プロジェクトは以下の姉妹リポジトリに関連しています。
 
 - [dante-corpus](https://github.com/7shi/dante-corpus) — 共通のコーパスライブラリおよび軽量CLI。正規化されたイタリア語原文、形態素トークン、引用範囲ツリーを `dante_corpus` API を通じて問い合わせ可能なデータベースとして提供します。**【必須】** 本プロジェクトは editable path dependency として各カントのテキストをここから読み込みます。
-- [dante-gemini-25](https://github.com/7shi/dante-gemini-25) — Gemini 2.5 Pro による『神曲』全篇の英訳・和訳プロジェクト。翻訳をセグメント単位で行うための場面境界データを持っています。本プロジェクトにはそのデータが `segments/` としてすでに取り込まれているため、**実行時には不要**です（詳細は[セグメント分割](#セグメント分割)を参照）。
+- [dante-gemini-25](https://github.com/7shi/dante-gemini-25)（[公開サイト](https://7shi.github.io/dante-gemini-25/)）— Gemini 2.5 Pro による『神曲』全篇の英訳・和訳プロジェクト。翻訳をセグメント単位で行うための場面境界データを持っています。本プロジェクトにはそのデータが `segments/` としてすでに取り込まれているため、**実行時には不要**です（詳細は[セグメント分割](#セグメント分割)を参照）。
 - [dante-la-el](https://github.com/7shi/dante-la-el)（[公開サイト](https://7shi.github.io/dante-la-el/index-ja.html)）— 『神曲』の英語（Carlyle・Temple Classics）・古代ギリシア語（Musurus）・ラテン語（Serravalle）の古典訳および注釈書をテキスト化し、翻訳と文法解説を添えた姉妹プロジェクト。本リポジトリのスクリプトとデザインを流用した英語・現代ギリシア語・エスペラントによる同じ形式の解説が付録として公開されており、`astra/` の解説統合・補正にも同リポジトリの公刊注釈テキストおよび3言語版解説を参照しています（**実行時には不要**）。
 
 ### 準備
